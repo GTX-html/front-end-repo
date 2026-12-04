@@ -79,6 +79,25 @@ main > article > section > p {
   letter-spacing: 0.5px;
   padding: 5px;
 }
+img {
+  width: 100%;
+  max-width: 400px;
+  display: block;
+  margin: 20px auto;
+  border-radius: 20px;
+  box-shadow: 0px 0px 7px 7px #f6f60076;
+}
+div.flores {
+  text-align: center;
+}
+span {
+  color: var(--pessego);
+  padding-top: -20px;
+  margin-bottom: 30px;
+}
+p.flower {
+  margin-bottom: 30px;
+}
 section#religiao {
   min-width: 100%;
   max-width: 768px;

@@ -3,4 +3,7 @@
     width: 768px;
     background-size: cover;
   }
+  img {
+    width: 400px;
+  }
 }
