@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu titulo aqui!</title>
+</head>
+<body>
+<form autocomplete="on" method="get">
+<p>
+<label for="year">Ano de nascimento: </label>
+<input type="number" id="year" min="1900" max="2026" oninput="calcular()" placeholder="Ex.: 2000"/>
+</p>
+<p>
+<label for="ano_atual">Sua provável idade é de: </label>
+<output id="ano_atual">N/D</output>
+</p>
+<p>
+<input type="submit" name="" id="" value="calcular" />
+<input type="reset" name="" id="" value="limpar" />
+</p>
+</form>
+<script>
+
+function calcular() {
+let y = new Date()
+let a = y.getFullYear()
+let num = document.getElementById('year')
+let num_ano = Number(num.value)
+if (num_ano < 1880||num_ano > new Date().getFullYear()) {
+  ano_atual. innerHTML = `<b>Insira um ano válido</b>`
+} else {
+  let data = new Date()
+  let ano = data.getFullYear()
+  ano_atual.innerHTML = Number(ano) - Number(year.value)
+}
+}
+
+</script>
+</body>
+</html>

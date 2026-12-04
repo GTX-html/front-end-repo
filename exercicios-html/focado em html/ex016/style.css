@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+body {
+background-image: linear-gradient(to top, #5DC1D0, #5DD0A6);
+height: 100%;
+}
+main {
+background-color: #f3f3f3dd;
+width: 300px;
+padding: 10px;
+margin: auto;
+border-radius: 10px;
+box-shadow: 4px 4px 4px rgba(180, 28, 255, 0.400);
+margin-bottom: 40px;
+}
+p {
+font-weight: bold;
+color: #000000;
+}
+h1 {
+color: #D05DC1;
+text-align: center;
+text-shadow: 1.5px 1.5px 1.5px #B41Caa;
+}
+h2 {
+color: #D05D87;
+}

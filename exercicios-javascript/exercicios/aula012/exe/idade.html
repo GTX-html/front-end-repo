@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+  <style>
+@font-face {
+font-family: "comic-pro";
+src: url(comic-sans-pro.ttf)
+}
+body {
+  background-color: #5dc1aa;
+  font-family: comic-pro;
+  font-size: 1.1em;
+}
+h1 {
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px black;
+}
+section {
+  width: 90%;
+  margin: auto;
+  background-color: white;
+  padding: 10px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 5px 3px #00000044;
+}
+input#ano {
+  width: 110px;
+}
+input {
+  font-weight: normal;
+  padding: 2px;
+}
+footer {
+  margin: 15px;
+  font-style: italic;
+  text-align: center;
+}
+img {
+  display: block;
+  width: 50vw;
+  margin: auto;
+  border-radius: 50%
+}
+</style>
+
+</head>
+<body>
+  <h1>Verificação de idade</h1>
+<section>
+
+<p>Ano de nascimento:<input id="ano" type="number"></p>
+<p>Seu gênero: 
+<input id="homem" name="rad" type="radio" checked>
+<label for="homem">Homem</label>
+<input id="mulher" name="rad" type="radio">
+<label for="mulher">Mulher</label>
+</p>
+<input type="button" value="verificar" onclick="verificar()"></input>
+<div id="conclusion">
+  <p id="text"></p>
+  <img id="foto" src="">
+</div>
+</section>
+<footer><p><strong>ATENÇÃO!</strong> Este exercício tem sim algumas limitações
+lógicas, mas ainda sim segue o esperado</p><p>Exercício de ©GTX</p></footer>
+<script>
+function verificar() {
+  let data = new Date()
+  let year = data.getFullYear()
+  let inp = document.getElementById('ano')
+  let text = document.getElementById('text')
+  let img = document.getElementById('foto')
+  let yearnb = Number(inp.value)
+//código 
+  if (inp.value.length == 0 || yearnb < 1880 || yearnb > year){
+alert('Número inválido ou inexistente. Tente novamente')
+  }
+  let gen = document.getElementsByName('rad')
+  let idade = year - yearnb
+  let genero = ''
+
+  if (gen[0].checked) {
+    genero = 'homem'
+if (idade >= 0 && idade <= 12) {
+  text.innerHTML = `<p>Você é uma criança de <strong>${idade}</strong> anos de idade</p>`
+  img.src = 'idades/crianca-menino.jpeg'
+} else if (idade >= 13 && idade < 18) {
+  text.innerHTML = `<p>Você é um adolescente de <strong>${idade}</strong> anos de idade</p>`
+  img.src = 'idades/garoto.jpeg'
+} else if (idade >= 18 && idade < 60) {
+  text.innerHTML = `<p>Você é um adulto de <strong>${idade}</strong> anos de
+  idade</p>`
+  img.src = 'idades/homem.jpeg'
+} else if (idade >= 60 && idade <= 146) {
+  text.innerHTML = `<p> Você é um idoso de <strong>${idade}</strong> anos de idade`
+  img.src = 'idades/idoso.jpeg'
+}
+  } 
+
+else if (gen[1].checked) {
+    genero = 'mulher'
+if (idade >= 0 && idade < 13) {
+  text.innerHTML = `<p>Você é uma criança de <strong>${idade}</strong> anos de idade</p>`
+  img.src = 'idades/crianca-menina.jpeg'
+} else if (idade >= 13 && idade < 18) {
+  text.innerHTML = `<p>Você é uma adolescente de <strong>${idade}</strong> anos de idade</p>`
+  img.src = 'idades/garota.jpeg'
+} else if (idade >= 18 && idade < 60) {
+  text.innerHTML = `<p>Você é uma adulta de <strong>${idade}</strong> anos de
+  idade</p>`
+  img.src = 'idades/mulher.jpeg'
+} else if (idade >= 60) {
+  text.innerHTML = `<p>Você é uma idosa de <strong>${idade}</strong> anos de
+  idade</p>`
+  img.src = 'idades/idosa.jpeg'
+}
+  }
+}
+</script>
+</body>
+</html>

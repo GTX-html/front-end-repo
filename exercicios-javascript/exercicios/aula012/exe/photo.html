@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <style>
+body {
+  background-color: lightgreen;
+  text-align: center;
+  font-size: 1.1em;
+}
+section {
+  width: 85%;
+  margin: auto;
+  background-color: #5dc1d0;
+  padding: 10px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 5px 3px #00000044;
+}
+footer {
+  margin: 15px;
+}
+img {
+  width: 50vw;
+  margin: auto;
+  border-radius: 50%;
+}
+</style>
+</head>
+<body id="back">
+  <header>
+    <h1 id="titl">Hora do dia</h1>
+  </header>
+  <section id="sect">
+    <div><p id="text"></p></div>
+    <div id="fundo"><img src="" id="temp"></div>
+  </section>
+  <footer id="foot"><em>&copy;GTX</em></footer>
+<script>
+let sec = document.querySelector('#sect')
+let backg = document.getElementById('back')
+let dt = new Date()
+let now = dt.getHours()
+let sek = dt.getSeconds()
+let txt = document.getElementById('text')
+let image = document.getElementById('temp')
+let hd = document.getElementById('titl')
+let foo = document.getElementById('foot')
+//código 
+ if (now >=18) {
+  txt.innerHTML = `Boa noite, são <strong>${now}:${sek}</strong> horas`
+  image.src = "tempo/noite.jpg"
+  backg.style.backgroundColor = "#041a40"
+  hd.style.color = "white"
+  sec.style.boxShadow = "2px 2px 6px 2px #ffffff88"
+  foo.style.color = "white"
+} else if (now >= 12) {
+  txt.innerHTML = `Boa tarde, são <strong>${now}:${sek}</strong> horas`
+  image.src = "tempo/tarde.jpg"
+  backg.style.backgroundColor = "#fffab9"
+} else if (now >= 5) {
+  txt.innerHTML = `Bom dia, são <strong>${now}:${sek}</strong> horas`
+  image.src = "tempo/dia.jpg"
+  backg.style.backgroundColor = "#ffffe3"
+}
+//fim do código 
+  </script>
+</body>
+</html>

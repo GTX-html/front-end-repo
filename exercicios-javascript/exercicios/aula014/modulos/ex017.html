@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <style>
+ @font-face {
+font-family: "comic-pro";
+src: url(comic-sans-pro.ttf)
+}
+body {
+  background-color: #5dc1aa;
+  font-family: comic-pro;
+  font-size: 1.1em;
+}
+h1 {
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px black;
+}
+section {
+  width: 90%;
+  margin: auto;
+  background-color: white;
+  padding: 10px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 5px 3px #00000044;
+}
+input#ano {
+  width: 110px;
+}
+input#inpnum {
+  width: 130px;
+}
+input {
+  margin: 6px;
+  font-weight: normal;
+  padding: 2px;
+}
+span {
+  margin: 5px;
+  font-weight: bold;
+}
+select {
+  display: block;
+  margin: auto;
+}
+option {
+  font-family: serif;
+  font-weight: bold;
+  margin: 2px;
+}
+footer {
+  color: white;
+  margin: 15px;
+  font-style: italic;
+  text-align: center;
+}
+img {
+  display: block;
+  width: 50vw;
+  margin: auto;
+  border-radius: 50%
+}
+
+    </style>
+    <title>Tabuada</title>
+</head>
+<body>
+
+  <h1>Tabuada legal:3</h1>
+<section>
+<div>
+<p>Número: <input id="inpnum" type="number"><input type="button" value="calcular" onclick="calcular()"></p>
+</div>
+<div>
+<select id="selecionar" size="10"></select>
+</div>
+</section>
+<footer>©GTX</footer>
+
+<script>
+
+function calcular() {
+  const inp = document.querySelector('input#inpnum')
+  const sel = document.querySelector('select#selecionar')
+  if (inp.value.trim() <= 0) {
+    alert('Número inválido. Só valem números positivos')
+} else {
+    const inp1 = inp.valueAsNumber
+    c = 1
+    for (let c = 1; c <= 10; c++) {
+    let item = document.createElement('option')
+    item.text = `${inp1} x ${c} = ${ inp1 * c}`
+    sel.appendChild(item)
+    }
+  }
+}
+</script>
+</body>
+</html>

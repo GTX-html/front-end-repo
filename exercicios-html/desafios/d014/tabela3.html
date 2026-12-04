@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu titulo aqui!</title>
+<style>
+caption {
+  background-color: lightgray;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 1.2em;
+  border: 1.5px 1.5px 1.5px 0px solid black;
+}
+table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+  text-align: center;
+}
+td, th {
+  border: 1.5px solid black;
+  padding: 5px;
+}
+th, .media {
+  background-color: gray;
+  color: white;
+  font-weight: bold;
+}
+.tipos {
+  background-color: #dddddd;
+  color: black;
+}
+
+
+</style>
+</head>
+<body>
+  <h1 style="text-align: center;">Boletim escolar zerado</h1>
+
+<table>
+<caption>Boletim escolar</caption>
+  <thead>
+   <tr>
+    <th rowspan="2" scope="row">Área</th>
+    <th rowspan="2" scope="row">Disciplinas</th>
+    <th colspan="2" scope="colgroup">Notas</th>
+    <th rowspan="2" scope="col">Média</th>
+   </tr>
+   <tr>
+    <th scope="col">Notas 1</th>
+    <th scope="col">Notas 2</th>
+   </tr>
+  </thead>
+  <tbody>
+
+    <tr>
+      <th scope="rowgroup" rowspan="4" class="tipos">Exatas</th>
+      <td>Matemática</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+    </tr>
+
+    <tr>
+      <td>Física</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+    </tr>
+
+    <tr>
+      <td>Química</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+    </tr>
+
+    <tr>
+      <td>Biologia</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+    </tr>
+
+    <tr>
+      <th scope="row" colspan="4">Média total de exatas</th>
+      <td class="media">0.0</td>
+    </tr>
+
+    <tr>
+      <th scope="rowgroup" rowspan="2" class="tipos">Humanas</th>
+      <td>História</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+    </tr>
+
+    <tr>
+      <td>Geografia</td>
+      <td>0.0</td>
+      <td>0.0</td>
+      <td>0.0</td>
+    </tr>
+
+    <tr>
+      <th scope="row" colspan="4">Média total de humanas</th>
+      <td class="media">0.0  </td>
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+</html>

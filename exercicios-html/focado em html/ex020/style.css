@@ -1,0 +1,35 @@
+
+footer {
+font-family: Monospace;
+background-color: dimgray;
+padding: 15px;
+}
+header > h1 {
+background-color: gray;
+margin: 20px 10px;
+box-shadow: 3px 3px 3px px #000000;
+}
+nav > a {
+margin-bottom: 0px;
+margin: 5px auto;
+text-indent: 15px;
+}
+a {
+display: block;
+background-color: lightgreen;
+border: 2px solid black;
+border-radius: 100px;
+}
+main {
+background-color: #96d7ff;
+}
+main > section > article{
+border-color: maroon;
+border-width: 2px;
+border-style: solid;
+margin: 10px;
+border-radius: 10px;
+}
+main > section > article > p {
+text-indent: 20px;
+}

@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+@media (min-width: 768px) {
+  body {
+    background-image: linear-gradient(to bottom, var(--azul), var(--amarelo));
+    font-size: 1.1em;
+}
+  section#login {
+    width: 80%;
+}
+  div#foto {
+    float: left;
+    height: 100%;
+    width: 40%;
+}
+  div#formulario {
+    float: right;
+    width: 60%;
+}
+  input#submeter {
+    min-width: 250px;
+    max-width: 300px;
+}
+}
+@media (min-width: 1024px) {
+  section#login {
+    width: 950px; 
+}
+  div#foto {
+    float: right;
+}
+  div#formulario {
+    float: left;
+}
+}

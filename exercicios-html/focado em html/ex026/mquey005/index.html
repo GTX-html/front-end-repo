@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/floco.css">
+    <title>Responsividade</title>
+  </head>
+  <body onresize="mudarTamanho()">
+    <header>
+      <h1>Meu site web</h1>
+<span id="burguer" class="material-symbols-outlined" onclick="clicarMenu()">
+menu
+</span>
+      <menu id="itens">
+      <ul>
+        <li><a href="#">Home</a>
+        <li><a href="#">Notícias</a>
+        <li/><a href="#">Agro</a>
+        <li/><a href="#">Política</a>
+        <li/><a href="#">Tech</a>
+      </ul>
+      </menu>
+    </header>
+    <main>
+        <article>
+          <h1>Manifesto GNU</h1>
+          <p>O MANIFESTO GNU
+O Manifesto GNU (originalmente "The GNU Manifesto") é um documento fundamental na história da computação, publicado em março de 1985 por Richard Stallman na revista Dr. Dobb's Journal. Ele foi escrito para explicar os objetivos, a filosofia e a motivação por trás do Projeto GNU — uma iniciativa anunciada em 1983 para criar um sistema operacional completo, totalmente livre e compatível com o Unix (daí o acrônimo recursivo: GNU's Not Unix).
+Mais do que um simples comunicado técnico, o manifesto tornou-se a pedra angular ética e política do movimento do Software Livre.
+<h2>O contexto histórico</h2>
+No início da década de 1980, a indústria de software passava por uma profunda transformação. Nos anos 1960 e 1970, era comum que programadores em universidades e laboratórios (como o próprio Stallman no laboratório de Inteligência Artificial do MIT) compartilhassem códigos-fonte livremente. O software era visto como um subproduto do hardware e como conhecimento científico colaborativo.
+Contudo, com a comercialização acelerada dos computadores, as empresas começaram a fechar seus códigos-fonte e a impor Acordos de Não Divulgação (NDAs) e licenças restritivas. Para Stallman, essa mudança destruiu a comunidade de colaboração e colocou os usuários diante de um dilema moral: ou aceitavam ficar proibidos de ajudar seus colegas e modificar seus próprios sistemas, ou violavam contratos e leis de direitos autorais. Recusando-se a aceitar esse modelo, Stallman pediu demissão do MIT em 1984 para dedicar-se integralmente à construção de uma alternativa ética.
+<h2>Os pilares filosóficos do manifesto</h2>
+O texto do Manifesto GNU parte de uma premissa ética simples, porém radical para o mercado da época: a cooperação entre usuários de computador é um direito fundamental e deve ser encorajada, não criminalizada.
+A Amizade e a Cooperação: Stallman argumenta que a regra de ouro da ética ("trate os outros como gostaria de ser tratado") exige que, se você gosta de um programa, deve poder compartilhá-lo com outras pessoas que também gostam dele. Impedir um usuário de ajudar outro ao negar o acesso ao código-fonte é, na visão do manifesto, uma atitude antissocial.
+Controle pelo Usuário: Quando um programa é proprietário (fechado), o desenvolvedor detém poder absoluto sobre o usuário. Se houver um erro (bug) ou uma funcionalidade indesejada, o usuário fica refém da boa vontade da empresa. Com o código aberto e livre, qualquer pessoa com conhecimento técnico pode inspecionar, corrigir e adaptar o software às suas necessidades.
+O Conceito de "Livre" (Free): O manifesto deixa claro que "software livre" refere-se à liberdade, não necessariamente ao preço zero ("free as in free speech, not free beer"). Embora o software GNU pudesse ser obtido sem custos, o ponto central era garantir que quem o recebesse tivesse o direito de executá-lo, estudá-lo, modificá-lo e redistribuí-lo.
+<h2>A estrutura técnica proposta</h2>
+No documento, Stallman detalha exatamente o que o sistema GNU precisava conter para substituir o Unix proprietário sem depender de nenhum código fechado. Ele lista os componentes essenciais que estavam sendo desenvolvidos ou que precisavam de colaboradores:
+Um kernel (núcleo do sistema);
+Um compilador C (que viria a se tornar o famoso GCC — GNU Compiler Collection);
+Um editor de textos poderoso e extensível (o GNU Emacs);
+Um depurador (o GDB);
+Um interpretador de comandos (shell, posteriormente consolidado com o Bash);
+Utilitários básicos de sistema, bibliotecas e ferramentas de rede.
+<h2>Respostas a às objeções econômicas</h2>
+Grande parte do Manifesto GNU é dedicada a rebater as críticas de que o software livre destruiria a economia da computação ou deixaria os programadores sem sustento. Stallman apresenta diversos argumentos para provar a viabilidade do modelo:
+O software não é um bem escasso: Copiar um programa tem custo marginal próximo a zero. Diferente de um carro ou uma maçã, se você dá uma cópia de um programa a alguém, você não perde a sua cópia. Restringir a cópia cria uma escassez artificial.
+Formas alternativas de remuneração: O manifesto aponta que programadores podem ser pagos para desenvolver funcionalidades específicas sob encomenda, prestar suporte técnico, oferecer consultoria, treinar usuários ou adaptar sistemas para empresas específicas, em vez de cobrar licenças pelo simples direito de cópia.
+Fim da duplicação de esforços: No modelo proprietário, dezenas de empresas gastam milhões reescrevendo os mesmos programas básicos do zero em segredo. No modelo GNU, o esforço coletivo permite construir uma base sólida uma única vez e evoluí-la continuamente, acelerando o progresso tecnológico de toda a sociedade.
+<h2>O impacto e o legado</h2>
+O Manifesto GNU não ficou apenas no papel; ele deu origem à Free Software Foundation (FSF) em outubro de 1985 e levou à criação da GPL (General Public License), a licença que introduziu o conceito de copyleft — um mecanismo jurídico que usa a própria lei de direitos autorais para garantir que qualquer modificação feita em um software livre continue sendo livre para sempre.
+No início dos anos 1990, o Projeto GNU já havia concluído quase todas as ferramentas essenciais de um sistema operacional (compilador, bibliotecas, shell, editores), faltando apenas um kernel estável (o GNU Hurd ainda estava em desenvolvimento). Foi nesse momento que Linus Torvalds criou o núcleo Linux e o licenciou sob a GPL de Stallman. A união do sistema GNU com o kernel Linux formou o GNU/Linux, que hoje sustenta a infraestrutura da internet, supercomputadores, servidores em nuvem, dispositivos embarcados e o próprio sistema Android.
+Em última análise, o Manifesto GNU redefiniu os limites da propriedade intelectual na era digital e provou que o desenvolvimento colaborativo, transparente e descentralizado é capaz de rivalizar — e muitas vezes superar — os maiores monopólios tecnológicos do mundo.</p>
+        </article>
+    </main>  
+<script type="text/javascript" charset="utf-8">
+  function clicarMenu() {
+    const lista = document.getElementById('itens')
+    if (lista.style.display == 'block') {
+      lista.style.display = "none"
+    } else {
+      lista.style.display = "block"
+    }
+}
+  function mudarTamanho() {
+    if (window.innerWidth >= 768) {
+      itens.style.display = "block"
+    } else {
+      itens.style.display = "none"
+  }
+}
+</script> 
+  </body>
+</html>

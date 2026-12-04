@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+input#speed {
+  width: 80px;
+}
+</style>
+    <title>Teste de velocidade</title>
+</head>
+<body>
+    <h1>Teste de velocidade</h1>
+
+<span>Sua velocidade é de</span> 
+
+  <input type="number" id="speed" value="verificar"> Km/h</input>
+
+  <input type="button" value="verificar" id="verify" onclick="clicar()"></input>
+
+<div id="block">
+
+</div>
+<script>
+function clicar() {
+var vel = document.querySelector('input#speed')
+var res = document.querySelector('div#block')
+var n1 = Number(vel.value)
+ res.innerHTML = `<p>Sua velocidade é de <strong>${n1}Km/h</strong></p>`
+
+if (n1 > 60) {
+  res.innerHTML += 'Sua velocidade excedeu o limite de <strong>60km/h</strong>. Você será multado'
+} else if (n1 < 0) {
+  res.innerHTML += 'Não existe velocidade negativa'
+} else {
+  res.innerHTML += 'Sua velocidade é lícita, vá com Deus'
+}
+}
+</script>
+</body>
+</html>

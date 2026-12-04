@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+background-color: lightyellow;
+font-family: arial;
+text-align: center;
+}
+div#inc {
+  width: 70%;
+  height: 100px;
+  background-color: lightcyan;
+  border: 3px solid green;
+  margin: auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  line-height: 100px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 2em;
+  border-radius: 100px;
+}
+button#crick, #minum, #zero {
+  height: 70px;
+  width: 200px;
+  display: block;
+  background-color: white;
+  border: 3px solid black;
+  margin: auto;
+  margin-top: 10px;
+  padding: 30px;
+  font-size: 1.3em;
+  font-weight: bold;
+  line-height: 0px;
+}
+button:active {
+  transform: scale(1.03);
+}
+</style>
+    <title>Testando o incremento</title>
+</head>
+<body id="back">
+ <div id="inc"><span id="num">0</span></div>
+<button id="crick" onclick="clicar()">Adicionar +1</button>
+<button id="minum" onclick="subtrair()">Subtrair -1</button>
+<button id="zero" onclick="zerar()">Zerar</button>
+<p><em>Site feito por <b>GTX©</b></em></p>
+<script>
+
+function clicar() {
+let bd = document.getElementById('back')
+let incree = document.getElementById('inc')
+let n1 = document.querySelector('span#num')
+let numb = Number(n1.innerHTML)
+num.innerHTML = `${++numb}`
+  }
+function subtrair() {
+let incree = document.getElementById('inc')
+let n1 = document.querySelector('span#num')
+let numb = Number(n1.innerHTML)
+num.innerHTML = `${--numb}`
+if (numb < 0) {
+  num.innerHTML = 0
+}
+}
+function zerar() {
+num.innerHTML = 0
+}
+</script>
+</body>
+</html>

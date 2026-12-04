@@ -1,0 +1,6 @@
+@media (min-width: 768px) {
+  section#religiao {
+    width: 768px;
+    background-size: cover;
+  }
+}

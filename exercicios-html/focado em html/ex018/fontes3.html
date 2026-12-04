@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alinhamento de texto</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+body {
+text-align: center;
+background-color: #FF9B5D;
+}
+h1 {
+font: normal bolder 4em "Patrick Hand";
+text-decoration: overline;
+text-decoration-color: #5dc1d0;
+color: #5dc1ff;
+}
+p {
+text-align: center;
+text-indent: 30px;
+font-palette: blue white #54abea;
+font-family: serif;
+font-weight: bold;
+}
+main{
+background-color: #e7e7e7;
+padding: 15px;
+border-radius: 12px;
+}
+button {
+width: 360px;
+height: 70px;
+font-size: 30px;
+border-radius: 40px;
+background-color: blue;
+color: white;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Bem vindo</h1>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<button id="btn-copiar" onclick="copiarTexto()">Copiar Texto</button>
+<p id="texto-lorem" style="display: none;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+  <script>
+    function copiarTexto() {
+      // 1. Pega o texto dentro do parágrafo
+      let texto = document.getElementById("texto-lorem").innerText;
+      let botao = document.getElementById("btn-copiar");
+
+      // 2. Copia para a área de transferência
+      navigator.clipboard.writeText(texto).then(() => {
+        // 3. Efeito visual de sucesso no botão
+        botao.innerText = "✔️ Copiado!";
+        botao.style.backgroundColor = "#2ecc71";
+
+        // 4. Reseta o botão após 2 segundos
+        setTimeout(() => {
+          botao.innerText = "Copiar Texto";
+          botao.style.backgroundColor = "#3498db";
+        }, 2000);
+      });
+    }
+  </script>
+</main>
+</body>
+</html>

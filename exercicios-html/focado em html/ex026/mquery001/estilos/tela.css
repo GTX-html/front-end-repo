@@ -1,0 +1,44 @@
+@charset "UTF-8";
+@media (min-width: 600px) {
+  header {
+    font-size: ;
+  }
+}
+@media (min-width: 1000px) {
+  header {
+    height: 15%;
+    font-size: 1.8rem;
+}
+}
+  * {
+  margin: 0px;
+  padding: 0px;
+  font-family: Arial, Sans-Serif;
+  font-size: normal;
+}
+body {
+  background-color: #ddd;
+}
+header {
+  padding: 5vh;
+  background-color: black;
+  color: #eeeeff;
+  margin-bottom: 20px;
+  text-align: center;
+}
+menu ul {
+  list-style-type: none;
+}
+menu li {
+  display: inline-block;
+}
+main {
+  min-width: 300px;
+  max-width: 800px;
+  display: block;
+  margin: auto;
+  padding: 20px;
+}
+article h2 {
+  margin: 15px;
+}

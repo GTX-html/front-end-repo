@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+<style>
+input#pais {
+  width: 100px;
+}
+input#verify {
+
+}
+</style>
+</head>
+<body>
+  <h1>Verificação de localidade</h1>
+
+<span>Eu moro no/na&nbsp;</span><input id="pais" type="text"></input>
+<input id="verify" type="button" value="verificar" onclick="clicar()"></input>
+<div id="blck"></div>
+
+<script>
+function clicar() {
+var cou = document.getElementById('pais')
+var country = cou.value
+var block = document.querySelector('div#blck')
+if (country == 'Brasil') {
+  block.innerHTML = `<br>Você é <strong>brasileiro</strong>`
+} else if (country == 'brasil') {
+  block.innerHTML += `<br>Você é <strong>brasileiro</strong>`
+} else {
+  block.innerHTML += 'Você é <strong>estrangeiro</strong>'
+}
+}
+</script>
+</body>
+</html>

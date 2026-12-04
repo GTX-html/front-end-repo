@@ -1,0 +1,129 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Kaisei+Opti&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
+
+@font-face {
+  font-family: 'Didot';
+  src: url("../linotype-didot-roman.ttf") format("truetype");
+  font-weight: normal;
+}
+
+:root {
+  --lirio: #D96BAF;
+  --pessego: #D9b56f;
+  --tango: #D96B99;
+}
+* {
+  padding: 0;
+  margin: 0;
+}
+body,html {
+  height: 100vh;
+  width: 100vw;
+  background-color: #100c10;
+  overflow-x: clip;
+}
+header#head {
+  height: 100px;
+  background-color: black;
+  font-family: "Italiana", serif;
+  color: var(--lirio);
+  text-align: center;
+  box-shadow: 5px 0px 10px 10px #00000055;
+}
+header#head > h1 {
+  font-size: 2.8em;
+  font-weight: 400;
+  line-height: 100px;
+  font-kerning: normal;
+  letter-spacing: 5px;
+}
+main {
+  display: block;
+  width: 80%;
+  max-width: 768px;
+  color: var(--tango);
+  border-radius: 20px;
+  margin: 30px auto;
+  padding: 10px;
+}
+main > article > section > h1,h2,h3 {
+  font-family: 'Didot';
+  margin: 15px;
+}
+main > article > section > h1 {
+  text-align: center;
+  color: #6BD9CC;
+  line-height: 1.1;
+  font-weight: 250;
+  margin: 20px;
+}
+main > article > section > h2 {
+  color: #6BD995;
+  text-align: center;
+  margin: 20px;
+  font-size: 1.6em;
+  letter-spacing: 2px;
+}
+main article > section > h3 {
+  line-height: 1.1;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+}
+main > article > section > p {
+  color: var(--pessego);
+  line-height: 1.5;
+  font-family: Arial;
+  font-size: 1.05em;
+  letter-spacing: 0.5px;
+  padding: 5px;
+}
+section#religiao {
+  min-width: 100%;
+  max-width: 768px;
+  background-image: url('../lirio1.png');
+  background-position: 20px;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-attachment: fixed;
+}
+div#section {
+  width: 100%;
+}
+div#section > h2 {
+  background-color: #100c1055;
+  color: #6BD995;
+  text-align: center;
+  margin: 20px;
+  padding: 10px;
+  font-size: 1.6em;
+  border-radius: 0px 0px 15px 15px;
+}
+div#section > h3 {
+  background-color: #100c10;
+  line-height: 1.1;
+  font-size: 20px;
+  font-weight: normal;
+  border-radius: 10px;
+  letter-spacing: 2px;
+  padding: 10px;
+}
+div#section > p {
+  background-color: #100c1060;
+  color: var(--pessego);
+  line-height: 1.5;
+  font-family: Arial;
+  font-size: 1.05em;
+  letter-spacing: 0.5px;
+  padding: 5px;
+  border-radius: 5px;
+}
+footer {
+  height: 50px;
+  text-align: center;
+  vertical-align: middle;
+}
+footer > p {
+  color: #ffff83;
+}

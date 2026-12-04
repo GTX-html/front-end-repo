@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabelas semânticas</title>
+<style>
+body {
+  font-family: arial;
+}
+table {
+  position: relative;
+  width: 300px;
+  border: 2px solid black;
+  border-collapse: collapse;
+  text-align: center;
+  margin: auto;
+}
+thead {
+  position: sticky;
+  top: -1px;
+  background-color: #333333;
+}
+td, th {
+  border: 1.2px solid black;
+  padding: 8px;
+}
+th {
+  background-color: #333333;
+  color: white;
+}
+tr:nth-child(odd) {
+  background-color: lightgray;
+}
+tr:nth-child(even) {
+  background-color: lightblue;
+  font-weight: 500;
+}
+thead, tfoot {
+  background-color: lightgray;
+  border: 2px solid black;
+}
+caption {
+  border: 2px 2px 2px 0px solid black;
+  background: black;
+  color: white;
+  font-size: 1.5em; 
+  font-weight: bold;
+  padding: 10px;
+}
+</style>
+</head>
+<body>
+  <h1>Top 6 pibs do Brasil</h1>
+ <table>
+  <caption>Ranking PIB</caption>
+   <thead>
+    <tr>
+      <th scope="col">Estados</th>
+      <th scope="col" style="width: 90px;">PIB (R$)</th>
+    </tr>
+   </thead>
+<tbody>
+    <tr>
+      <td>São Paulo</td>
+      <td>3.444.814.033</td>
+    </tr>
+    <tr>
+      <td>Rio de Janeiro</td>
+      <td>1.172.871.443</td>
+    </tr>
+    <tr>
+      <td>Minas Gerais</td>
+      <td>971.978.551</td>
+    </tr>
+    <tr>
+      <td>Paraná</td>
+      <td>670.919.162</td>
+    </tr>
+    <tr>
+      <td>Rio Grande do Sul</td>
+      <td>650.107.022</td>
+    </tr>
+    <tr>
+      <td>Santa Catarina</td>
+      <td>513.393.973</td>
+    </tr>
+    <tr>
+      <td>São Paulo</td>
+      <td>3.444.814.033</td>
+    </tr>
+    <tr>
+      <td>Rio de Janeiro</td>
+      <td>1.172.871.443</td>
+    </tr>
+    <tr>
+      <td>Minas Gerais</td>
+      <td>971.978.551</td>
+    </tr>
+    <tr>
+      <td>Paraná</td>
+      <td>670.919.162</td>
+    </tr>
+    <tr>
+      <td>Rio Grande do Sul</td>
+      <td>650.107.022</td>
+    </tr>
+    <tr>
+      <td>Santa Catarina</td>
+      <td>513.393.973</td>
+    </tr>
+    <tr>
+      <td>São Paulo</td>
+      <td>3.444.814.033</td>
+    </tr>
+    <tr>
+      <td>Rio de Janeiro</td>
+      <td>1.172.871.443</td>
+    </tr>
+    <tr>
+      <td>Minas Gerais</td>
+      <td>971.978.551</td>
+    </tr>
+    <tr>
+      <td>Paraná</td>
+      <td>670.919.162</td>
+    </tr>
+    <tr>
+      <td>Rio Grande do Sul</td>
+      <td>650.107.022</td>
+    </tr>
+    <tr>
+      <td>Santa Catarina</td>
+      <td>513.393.973</td>
+    </tr>
+    <tr>
+      <td>São Paulo</td>
+      <td>3.444.814.033</td>
+    </tr>
+    <tr>
+      <td>Rio de Janeiro</td>
+      <td>1.172.871.443</td>
+    </tr>
+    <tr>
+      <td>Minas Gerais</td>
+      <td>971.978.551</td>
+    </tr>
+    <tr>
+      <td>Paraná</td>
+      <td>670.919.162</td>
+    </tr>
+    <tr>
+      <td>Rio Grande do Sul</td>
+      <td>650.107.022</td>
+    </tr>
+    <tr>
+      <td>Santa Catarina</td>
+      <td>513.393.973</td>
+    </tr>
+      <tr>
+      <td>São Paulo</td>
+      <td>3.444.814.033</td>
+    </tr>
+    <tr>
+      <td>Rio de Janeiro</td>
+      <td>1.172.871.443</td>
+    </tr>
+    <tr>
+      <td>Minas Gerais</td>
+      <td>971.978.551</td>
+    </tr>
+    <tr>
+      <td>Paraná</td>
+      <td>670.919.162</td>
+    </tr>
+    <tr>
+      <td>Rio Grande do Sul</td>
+      <td>650.107.022</td>
+    </tr>
+    <tr>
+      <td>Santa Catarina</td>
+      <td>513.393.973</td>
+    </tr>
+      <tr>
+      <td>São Paulo</td>
+      <td>3.444.814.033</td>
+    </tr>
+    <tr>
+      <td>Rio de Janeiro</td>
+      <td>1.172.871.443</td>
+    </tr>
+    <tr>
+      <td>Minas Gerais</td>
+      <td>971.978.551</td>
+    </tr>
+    <tr>
+      <td>Paraná</td>
+      <td>670.919.162</td>
+    </tr>
+    <tr>
+      <td>Rio Grande do Sul</td>
+      <td>650.107.022</td>
+    </tr>
+    <tr>
+      <td>Santa Catarina</td>
+      <td>513.393.973</td>
+    </tr>
+  
+   </tbody>
+   
+   <tfoot>
+    <tr>
+      <th scope="row">Total em R$</th>
+      <th scope="row"><strong>7.424.084.184</strong></th>
+    </tr>
+   </tfoot>
+  </table>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<script>
+  let max = 30
+  let numero = Number(prompt(`Digite um número de 1 a ${max}`))
+  let qua = numero ** 2
+
+  if (numero > max) {
+    alert(`UM NÚMERO ENTRE 1 E ${max} SEU LIXO IMUNDO`);
+  } else {
+    alert(`O número ${numero} ao quadrado é igual a ${qua}`);
+  }
+</script>
+</body>
+</html>

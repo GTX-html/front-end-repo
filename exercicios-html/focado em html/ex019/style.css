@@ -1,0 +1,31 @@
+@charset "UTF-8";
+
+h1 {
+text-align: left;
+font-family: Arial;
+font-weight: bolder;
+}
+.basico {
+color: #D0A622;
+}
+.medio {
+color: #D06C22;
+}
+.complexo {
+color: #D05D22;
+}
+#principal {
+text-align: center;
+font-size: 2em;
+background-color: #ea8eea;
+color: purple;
+text-decoration: overline;
+text-decoration-color: #500050;
+}
+.mon {
+background-color: #f1f1f1;
+}
+h2 {
+background-color: #AEE0FF;
+border: 2px solid black;
+}

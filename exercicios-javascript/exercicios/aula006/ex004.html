@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu titulo aqui!</title>
+<style>
+body {
+  font-family: serif;
+  font-size: 2em;
+  margin: 15px;
+}
+p {
+  width: 95%;
+}
+button {
+  background-color: lightblue;
+  border-radius: 100px;
+  border: 3px solid white;
+  outline-width: 1px;
+  outline-color: Black;
+}
+</style>
+</head>
+<body>
+<p>O que significa a sigla da linguagem <span>HTML</span>? clique no span</p>
+<dialog style="display: none;"></dialog>
+  um
+<script>
+var nome = 'Luiz Gustavo'
+var saldo = 678.98
+const formatacao = saldo.toLocaleString('pt-BR', {style: "currency", currency: 'BRL'});
+//Esqueci do "e"
+
+document.write(`<p>Olá ${nome}! Seu nome tem ${nome.length} letras.</p>`)
+
+document.write(`<p>Seu nome em maiúsculo é <strong>${nome.toUpperCase()}</strong>.</p>`)
+
+document.write(`<p>E seu nome em minúsculas é <strong>${nome.toLowerCase()}</strong>.</p>`)
+
+document.write(`Seu saldo é ${formatacao}`)
+
+document.write(``)
+  function segurar(button) {
+    
+  }
+</script>
+</body>
+</html>

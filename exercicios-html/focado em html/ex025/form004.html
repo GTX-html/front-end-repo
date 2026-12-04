@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilo.css" type="text/css" media="all"/>
+  <title>Seu titulo aqui!</title>
+</head>
+<body>
+<header>
+<h1>Expressões regulares</h1>
+</header>
+<form autocomplete="on">
+<fieldset id="dados">
+<legend>Dados pessoais</legend>
+<form method="get" autocomplete="on">
+<p>
+<label for="nome">Nome:</label>
+<input type="text" name="nome" id="nome"/>
+</p>
+<p>
+<label for="iemail">Email: </label>
+<input type="email" id="iemail" autocomplete="email" required/>
+</p>
+<p>
+<label for="inum">Telefone: </label>
+<input type="tel" id="inum" pattern="^\(\d{2}\)\d{4,5}-\d{4}$" required=""/>
+</p>
+</fieldset>
+<p>
+<div>
+<input type="submit" id="" value="resetar">
+<input type="reset" id="reset" value="limpar">
+</p>
+</div>
+</form>
+</body>
+</html>

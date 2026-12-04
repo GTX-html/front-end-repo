@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+* {
+  font-family: Arial, Sans-Serif, Times, Serif;
+  font-size: 1.2rem;
+  margin: 0;
+  padding: 0;
+}
+html, body {
+  height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+}
+body {
+  background: black url('../imagens/back-phone.jpg') no-repeat;
+  background-position: center center;
+}
+main {
+  background: rgb(255, 255, 255, 0.750);
+  width: 90%;
+  margin: auto;
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 15px;
+}
+h1 {
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px 0px black;
+}
+img {
+  display: block;
+  margin: auto;
+}
+div {
+  position: relative;
+  padding: 0px -20px 30px -20px;
+  padding-bottom: 59%;
+}
+div.sketchfab-embed-wrapper > iframe {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  height: 90%;
+  width: 90%;
+}
+img[alt="telefone"]{display: block;}
+img[alt="tablet"]{display: none;}
+img[alt="impressora"]{display:none;}
+img[alt="computador"]{display:none;}
+img[alt="televisão"]{display:none;}

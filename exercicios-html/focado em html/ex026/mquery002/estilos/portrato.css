@@ -1,0 +1,6 @@
+html, body {
+  background-image: url('../imagens/cev-portrait.jpg');
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  font-size: 1.2em;
+}

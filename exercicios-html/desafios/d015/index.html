@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="estilos/style.css"/>
+    <link rel="stylesheet" href="estilos/medias.css">
+    <title>Tela de log in</title>
+  </head>
+<body>
+  <main>
+    <section id="login">
+      <div id="foto">
+          
+      </div>
+
+      <div id="formulario">
+        <form action="" method="get" accept-charset="utf-8" autocomplete="on">
+          <h1>Cadastre-se</h1>
+        <div id="user-email">
+          <label for="email">Email de usuário:</label>
+          <span class="material-symbols-outlined">person</span>
+          <input type="email" autocomplete="email" id="email" placeholder="  meuemail@gmail.com" required/>
+        </div>
+
+        <div id="user-password">
+          <label for="senha">Senha:</label>
+          <span class="material-symbols-outlined">vpn_key</span>
+          <input type="text" autocomplete="new-password" id="senha" minlength="8" maxlength="12" required/>
+          <a id="esquecimento" href="#">Esqueci minha senha</a>
+        </div>
+          <input type="submit" id="submeter" value="Me cadastrar"/>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

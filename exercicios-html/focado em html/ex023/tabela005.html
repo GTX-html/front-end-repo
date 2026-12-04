@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício de tabela</title>
+<style>
+table {
+  width: 90%;
+  border-collapse: collapse;
+  margin: auto;
+  text-align: center;
+}
+td, th {
+  border: 1.5px solid black;
+  padding: 5px;
+}
+th {
+  background-color: lightgray;
+}
+#nomes {
+  background-color: lightblue;
+}
+#idades {
+  background-color: lightpink;
+}
+#estados {
+  background-color: lightyellow;
+}
+</style>
+</head>
+<body>
+<h1>Exercício de tabela</h1>
+<table>
+
+<colgroup>
+  <col id="nomes">
+  <col id="idades" span="2">
+  <col id="estados">
+</colgroup>
+
+<tr>
+  <th>Nome</th>
+  <th>Idade</th>
+  <th>Gênero</th>
+  <th>Estado(UF)</th>
+</tr>
+
+<tr>
+  <td>Maria</td>
+  <td>54</td>
+  <td>feminino</td>
+  <td>Pará</td>
+</tr>
+
+<tr>
+  <td>José</td>
+  <td>33</td>
+  <td>masculino</td>
+  <td>Goiás</td>
+</tr>
+
+<tr>
+  <td>Abedenego</td>
+  <td>126</td>
+  <td>masculino</td>
+  <td>Acre</td>
+</tr>
+
+<tr>
+  <td>Josefina</td>
+  <td>77</td>
+  <td>feminino</td>
+  <td>Amazonas</td>
+</tr>
+
+<tr>
+  <td>Geraldo</td>
+  <td>47</td>
+  <td>masculino</td>
+  <td>Piauí</td>
+</tr>
+
+
+</table>
+</body>
+</html>

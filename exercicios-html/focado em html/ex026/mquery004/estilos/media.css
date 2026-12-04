@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+@media print {
+  body {
+    background-color: lightblue;
+}
+main {
+  background-color: #EFC0FF;
+  font-family: Courier;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+main {
+  background-color: #ffb6c1c7;
+}
+img[alt="telefone"] { display: none;}
+img[alt="tablet"] { display: none;}
+img[alt="impressora"] { display: block;}
+img[alt="computador"] { display: none;}
+img[alt="televisão"] { display: none;}
+main::after {
+  content: "Site feito por GTX";
+  align-content: center;
+}
+}
+@media screen and (min-width: 768px){ 
+  body {
+    background: url('../imagens/back-tablet.jpg');
+}
+img[alt="telefone"] {display: none;}
+img[alt="tablet"] {display: block;}
+img[alt="notebook"] {display: none;}
+img[alt="impressora"] {display: none;}
+img[alt="computador"] {display: none;}
+img[alt="televisão"] {display: none;}
+}
+@media screen and (min-width: 1024px){ 
+  body {
+  background: url('../imagens/back-pc.jpg');
+}
+img[alt="telefone"] {display: none;}
+img[alt="tablet"] {display: none;}
+img[alt="impressora"] {display: none;}
+img[alt="computador"] {display: block;}
+img[alt="televisão"] {display: none;}
+}
+@media screen and (min-width: 1280px) {
+  img[alt="telefone"] {display: none;}
+  img[alt="tablet"] {display: none;}
+  img[alt="computador"] {display: block;}
+  img[alt="impressora"] {display: none;}
+  img[alt="televisão"] {display: none;}
+}
+@media screen and (min-width: 1536px){ 
+  body { 
+    background: url('../imagens/back-tv.jpg');
+}
+img[alt="telefone"] {display: none;}
+img[alt="tablet"] {display: none;}
+img[alt="impressora"] {display: none;}
+img[alt="computador"] {display: none;}
+img[alt="televisão"] {display: block;}
+}

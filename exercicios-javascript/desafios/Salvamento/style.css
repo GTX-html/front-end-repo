@@ -1,0 +1,42 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+header {
+  background-color: #431e32;
+  color: white;
+  font-family: Serif;
+  text-align: center;
+  padding: 20px;
+  font-kerning: normal;
+  letter-spacing: 2px;
+}
+div {
+  width: 87%;
+  background-color: #ffa1b1ab;
+  margin: 20px auto;
+  padding: 10px;
+  border-left: 6px solid #5b0d3b;
+  border-radius: 15px;
+}
+div h2 {
+  color: #44151e;
+  margin: 10px;
+}
+div p {
+  padding: 3px;
+  margin: 3px;
+  font-size: 1.1em;
+}
+span {
+  font-size: 1.1em;
+  font-weight: bold;
+}
+button {
+  display: block;
+  width: 60vw;
+  margin: auto;
+  padding: 20px;
+  border: 3px solid #240324;
+  border-radius: 90px;
+}

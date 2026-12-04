@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="fav.ico">
+    <title>Mais formatações de texto</title>
+</head>
+<body>
+<h1>Outras formatações</h1>
+<h2>Monoespaçamento / préformatação</h2>
+<p>Para classificarmos uma tag em especifico no documento HTML usamos o parâmetro <code>class</code></p>
+<p>Veja que a fonte ficou diferente porque é um monoespaçamento que coloca a mesma distância de espaço para cada letra. Veja a diferença</p>
+<p>Agora para fazer uma préformatação usamos a tag <code>pre</code>. Exemplo:</p>
+<pre>
+      print("Olá Mundo!")
+</pre>
+<p>A tag <code>pre</code> já vem naturalmente com a fonte monoespaçada e conserva as partes em branco sem puxar o texto pro começo como na tag <code>p</code>.</p>
+<h2>Citações simples</h2>
+<p>Como diria Sócrates:<q>Só sei que nada sei</q>.</p>
+<p>Aqui usamos a tag <code>q</code> que significa citação e adiciona aspas ao texto. Também vale colocar as aspas naturalmente mas recomendo usar essa tag em citações que ficam na mesma linha do texto que vem antes</p>
+<h2>Citações completas</h2>
+<p>Segundo Jesus Cristo:</p>
+<blockquote><q>Conhecereis a verdade, e a 
+verdade vos libertará</q></blockquote>
+<p>Você ainda pode usar a tag <code>q</code> para adicionar as aspas de citação.</p>
+<h2>Abreviações</h2>
+<p>A confederação que cuida do futebol brasileiro é a <abbr title="Confederação Brasileira de Futebol" tabindex="0">CBF</abbr></p>
+<p>Aqui usamos a tag <code>abbr</code> com o parâmetro <code>title</code> com o suposto significado</p>
+<h2>Textos invertidos</h2>
+<p><bdo dir="rtl">HTML é muito bom!</bdo></p>
+<p><bdo dir="ltr">HTML é muito bom!</bdo></p>
+<p>Aqui usamos a tag <code>bdo</code> para definir a direção do texto, se ele vai da direta pra esquerda: <code>bdo dir="rtl"</code>
+</p>. Ou se vai da esquerda pra direita(padrão): <code>bdo dir="ltr"</code>
+</body>
+</html>

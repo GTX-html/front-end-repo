@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu titulo aqui!</title>
+<style>
+
+body {
+  font-family: Comic Sans MS;
+}
+table {
+  width: 220px;
+  border-collapse: collapse;
+  text-align: center;
+  margin: auto;
+}
+td {
+  border: 1.5px solid black;
+  padding: 10px;
+}
+.row, .col {
+  background-color: lightgray;
+  border-width: 2px;
+}
+
+</style>
+</head>
+<body>
+<h1>Mesclagem de células</h1>
+
+<table>
+
+<tr>
+  <td>A</td>
+  
+  <td class="col" colspan="3">C</td>
+
+</tr>
+<tr>
+  <td class="row" rowspan="3">E</td>
+  <td>F</td>
+  <td>G</td>
+  <td>H</td>
+</tr>
+<tr>
+  
+  <td>J</td>
+  <td>K</td>
+  <td>L</td>
+</tr>
+<tr>
+  
+  <td>N</td>
+  <td>O</td>
+  <td>P</td>
+</tr>
+
+</table>
+<script>
+var palavra = prompt("Me diga uma palavra")
+while (palavra.length < 8) {
+  alert("O mínimo de caracteres são 8. Tente novamente")
+  palavra = prompt("Me diga uma palavra")
+}
+alert(`A palavra ${palavra} em maiúsculo é ${palavra.toUpperCase()}`)
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+@charset "UFT-8";
+
+@media print {
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Courier New", Courier, Monospace;
+  font-size: normal;
+}
+menu {
+display: none;
+}
+header {
+  padding: 20px !important;
+  background: #000000 !important;
+  color: #eeeeff;
+  margin-bottom: 10px;
+  text-align: center;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+main {
+  min-width: 300px;
+  max-width: 500px;
+  display: block;
+  margin: auto;
+  padding: 20px;
+}
+article h2 {
+  margin: 15px;
+}
+}

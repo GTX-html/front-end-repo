@@ -1,0 +1,100 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Rye&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+:root {
+  --fonte1: Verdana, Geneva, Tahoma, sans-serif;
+  --fonte2: "Rye";
+  --fonte3: "Sriracha";
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  font-size: 1em;
+}
+
+html, body {
+  min-height: 100%;
+  background-color: lightgray;
+  font-family: var(--fonte1);
+}
+
+header {
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+header > h1 {
+  padding-top: 50px;
+  font-variant: small-caps;
+  font-family: "Rye";
+  font-size: 8vw;
+}
+
+header p {
+  padding-bottom: 50px;
+}
+
+header a, footer a {
+  color: white;
+  text-decoration: none;
+}
+
+header a:hover, footer a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 10vh 0px;
+  line-height: 2em;
+  padding-left: 10px;
+  font-family: var(--fonte3);
+  font-size: 3.5vw;
+  font-weight: 500;
+}
+
+section > p {
+  padding-left: 10px;
+  padding-bottom: 2em;
+}
+
+section.normal {
+  background-color: white;
+}
+
+section.imagem {
+  background-color: gray;
+  color: white;
+  box-shadow: inset 6px 6px 13px 0px #00000075;
+}
+
+section#img1 {
+  background-image:url("../imagens/background001.jpg");
+  background-position: right center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+section#img2 {
+  background-image: url("../imagens/background002.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+section.imagem > p {
+  display: inline-block;
+  background-color: #00000055;
+  color: white;
+  padding: 8px;
+  text-shadow: 1px 1px 1px black;
+}
+
+footer {
+  background-color: black;
+  text-align: center;
+}

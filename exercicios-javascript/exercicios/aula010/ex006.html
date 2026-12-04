@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+<style>
+  div {
+    height: 220px;
+    width: 220px;
+    background-color: lightgreen;
+    margin: auto;
+    line-height: 220px;
+    text-align: center;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div id="caixa">Clique aqui</div>
+<script>
+var block = window.document.querySelector('div#caixa')
+
+block.addEventListener('click', clicar)
+block.addEventListener('touchstart', pressionar)
+block.addEventListener('touchend', soltar)
+
+function clicar() {
+  block.style.backgroundColor = "red"
+  block.innerText = 'Você clicou'
+}
+function pressionar() {
+  block.style.backgroundColor = "lightblue"
+  block.innerText = 'Você está pressionando'
+}
+function soltar() {
+  block.style.backgroundColor = ""
+  block.innerText = 'Clique aqui'
+}
+</script>
+</body>
+</html>

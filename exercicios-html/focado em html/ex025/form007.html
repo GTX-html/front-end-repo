@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css" type="text/css" media="all" />
+  <title>Seu titulo aqui!</title>
+</head>
+<body>
+<header>
+  <h1>OPÇÕES E SELEÇÃO</h1>
+</header>
+<form action="" method="get" accept-charset="utf-8">
+<fieldset>
+<p>
+  <label for="estado">Estado: </label>
+</p>
+<p><select id="estado">
+<option selected>--SELECIONE--</option>
+<optgroup label="Sul">
+    <option value="SC">Santa Catarina</option>
+    <option value="PR">Paraná</option>
+    <option value="RS">Rio Grande do Sul</option>
+</optgroup>
+<optgroup label="Região Sudeste">
+  <option value="MG">Minas Gerais</option>
+  <option value="ES">Espírito Santo</option>
+  <option value="SP">São Paulo</option>
+  <option value="RJ">Rio de Janeiro</option>
+</optgroup>
+<optgroup label="Região Centro-Oeste">
+  <option value="MT">Mato Grosso</option>
+  <option value="MS">Mato Grosso do Sul</option>
+  <option value="GO">Goiás</option>
+  <option value="DF">Distrito Federal</option>
+</optgroup>
+<optgroup label="Região Nordeste">
+  <option value="BA">Bahia</option>
+  <option value="MA">Maranhão</option>
+  <option value="PI">Piauí</option>
+  <option value="PE">Pernambuco</option>
+  <option value="PB">Paraíba</option>
+  <option value="AL">Alagoas</option>
+  <option value="CE">Ceará</option>
+  <option value="SE">Sergipe</option>
+  <option value="RN">Rio Grande do Norte</option>
+</optgroup>
+<optgroup label="Região Norte">
+  <option value="AM">Amazonas</option>
+  <option value="PA">Pará</option>
+  <option value="AP">Amapá</option>
+  <option value="RR">Roraima</option>
+  <option value="RO">Rondônia</option>
+  <option value="AC ">Acre</option>
+</optgroup>
+  </select>
+</p>
+</fieldset>
+<fieldset>
+<p>
+<label for="ilist">Estado/UF: </label>
+<p>
+<input type="text" id="ilist" list="lista" placeholder="Insira seu estado">
+<datalist id="lista">
+
+<optgroup label="Sul">
+    <option value="SC">Santa Catarina</option>
+    <option value="PR">Paraná</option>
+    <option value="RS">Rio Grande do Sul</option>
+</optgroup>
+<optgroup label="Região Sudeste">
+  <option value="MG">Minas Gerais</option>
+  <option value="ES">Espírito Santo</option>
+  <option value="SP">São Paulo</option>
+  <option value="RJ">Rio de Janeiro</option>
+</optgroup>
+<optgroup label="Região Centro-Oeste">
+  <option value="MT">Mato Grosso</option>
+  <option value="MS">Mato Grosso do Sul</option>
+  <option value="GO">Goiás</option>
+  <option value="DF">Distrito Federal</option>
+</optgroup>
+<optgroup label="Região Nordeste">
+  <option value="BA">Bahia</option>
+  <option value="MA">Maranhão</option>
+  <option value="PI">Piauí</option>
+  <option value="PE">Pernambuco</option>
+  <option value="PB">Paraíba</option>
+  <option value="AL">Alagoas</option>
+  <option value="CE">Ceará</option>
+  <option value="SE">Sergipe</option>
+  <option value="RN">Rio Grande do Norte</option>
+</optgroup>
+<optgroup label="Região Norte">
+  <option value="AM">Amazonas</option>
+  <option value="PA">Pará</option>
+  <option value="AP">Amapá</option>
+  <option value="RR">Roraima</option>
+  <option value="RO">Rondônia</option>
+  <option value="AC ">Acre</option>
+</optgroup>
+
+</datalist>
+</p>
+</fieldset>
+<fieldset>
+<p><label for="msg">Mensagem: </label></p>
+
+<textarea id="msg" cols="35" rows="10" placeholder="&nbsp;Digite sua mensagem"></textarea>
+</fieldset>
+<div>
+<input type="submit" name="" id="sub" value="confirmar" />
+<input type="reset" name="" id="reset" value="limpar" />
+</div>
+</fieldset>
+</form>
+</body>
+</html>

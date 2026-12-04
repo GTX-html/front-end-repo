@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+  <style>
+@font-face {
+font-family: "comic-pro";
+src: url(comic-sans-pro.ttf)
+}
+body {
+  background-color: #5dc1aa;
+  font-family: comic-pro;
+  font-size: 1.1em;
+}
+h1 {
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px black;
+}
+section {
+  width: 90%;
+  margin: auto;
+  background-color: white;
+  padding: 10px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 5px 3px #00000044;
+}
+input#ano {
+  width: 110px;
+}
+input {
+  font-weight: normal;
+  padding: 2px;
+}
+select {
+  width: 150px;
+}
+footer {
+  margin: 15px;
+  font-style: italic;
+  text-align: center;
+}
+img {
+  display: block;
+  width: 50vw;
+  margin: auto;
+  border-radius: 50%
+}
+</style>
+
+</head>
+<body>
+  <h1>Verificação de idade</h1>
+<section>
+
+<p><label for="numb">Número: </label><input type="number" id="numb" placeholder="Apenas de 1 a 100"/><input type="button" value="adicionar" onclick="adicionar()"></p>
+<div>
+  <select id="selec" size="15">
+    
+  </select>
+<input type="button" value="finalizar" onclick="consumar()"/>
+</div>
+<div id="caixa">
+  
+</div>
+</section>
+<footer><p><strong>ATENÇÃO!</strong> Este exercício tem sim algumas limitações
+lógicas, mas ainda sim segue o esperado</p><p>Exercício de ©GTX</p></footer>
+<script>
+const inp = document.getElementById('numb')
+const num = Number(inp.value)
+const sel = document.getElementById('selec')
+const block = document.getElementById('caixa')
+let vetor = []
+//código 
+function isNumber(n) {
+  if (Number(n) >= 1 && Number(n) <= 100) {
+  return true
+} else {
+  return false
+  }
+}
+function inList(n, l) {
+  if (l.indexOf(Number(n)) != -1) {
+  return true
+} else {
+  return false
+  }
+}
+function adicionar() {
+if (isNumber(inp.value) && !inList(inp.value, vetor)) {
+  vetor.push(Number(inp.value))
+  let it = document.createElement('option')
+  it.innerHTML += `<p>Número ${inp.value} adicionado</p>`
+  sel.appendChild(it)
+} else {
+  alert('Valor inválido. Ou já existe, ou excede o esperado')
+  }
+  block.innerHTML = ''
+  inp.value = ''
+  inp.focus()
+} 
+function consumar() {
+  if (vetor.length == 0 ) {
+  alert('Adicione números para o vetor')
+} else {
+  let com = vetor.length
+  let maior = vetor[0]
+  let menor = vetor[0]
+  let soma = 0
+  let media = 0
+    for (let pos in vetor) {
+      soma += vetor[pos]
+      if (vetor[pos] > maior) {
+        maior = vetor[pos]
+    } if (vetor[pos] < menor) {
+        menor = vetor[pos]
+  }
+}
+  media = soma / Number(com)
+  block.innerHTML = ''
+  block.innerHTML += `<p>Seu vetor tem <strong>${com}</strong> números</p>`
+  block.innerHTML += `<p>O maior número da lista é <b>${maior}</b></p>`
+  block.innerHTML += `<p>O menor número da lista é <strong>${menor}</strong></p>`
+  block.innerHTML += `A soma de todos os números é igual a <b>${soma}</b>`
+  block.innerHTML += `<p>E a media de todos esses números é igual a <b>${media}</b></p>`
+  }
+}
+</script>
+</body>
+</html>

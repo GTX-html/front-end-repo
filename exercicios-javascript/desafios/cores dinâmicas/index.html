@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style type="text/css" media="all">
+    fieldset {
+      display: block;
+      width: 70%;
+      margin: auto;
+      border-radius: 20px;
+      border: 2px solid black;
+    }
+    #cor {
+
+      height: 20px;
+      margin: 10px;
+      background-color: #e1e1e1;
+      border: 1px solid black;
+      border-radius: 3px;
+}
+  </style>
+  <title>Seu titulo aqui!</title>
+</head>
+<body id="fundo">
+  <h1>Mudar cor do fundo</h1>
+  <form action="" method="get" accept-charset="utf-8">
+  <fieldset>
+    <legend>Cor de fundo</legend>
+    <input type="text" pattern="^(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$
+" id="cor" min="6" maxlength="8"/>
+    <p id="text" style="color: red;"></p>
+    <input type="button" value="Confirmar" onclick="mudarCor()"/>
+  </fieldset>
+    </form>
+<script type="text/javascript" charset="utf-8">
+  function mudarCor() {
+    let cor = document.getElementById('cor')
+    let hex = cor.value
+    let hexl = hex.length
+    let back = document.getElementById('fundo') 
+    let texto = document.getElementById('text')
+
+    if (hexl == 7 || hexl < 6) {
+      cor.style.border = '2px solid red'
+      cor.style.backgroundColor = '#ff000033'
+      texto.innerHTML = 'Digite apenas 6 ou 8 caracteres. Tente novamente'
+      cor.style.textTransform = 'uppercase'
+    } else if (hex.length == 8 || hex.length == 6) {
+    back.style.backgroundColor = `#${hex}`
+    cor.style.border = '1px solid black'
+    cor.style.backgroundColor = '#e1e1e1'
+    texto.innerHTML = ''
+    cor.style.textTransform = "uppercase"
+    }
+}  
+</script>
+</body>
+</html>

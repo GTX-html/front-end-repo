@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+html, body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: #23f;
+  background-size: contain;
+  text-align: center;
+}
+h1 {
+  text-shadow: 3px 2px 0px #8f4e00;
+}
+@media screen and (orientation: portrait) {
+  html, body {
+  background-image: url('imagens/cev-portrait.jpg');
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  font-size: 1.2em;
+  }
+}
+@media screen and (orientation:landscape) {
+  html, body {
+  background-image: url('imagens/cev-landscape.jpg');
+  background-position: left bottom;
+  background-repeat: no-repeat;
+  color: #005b79;
+  font-size: 1.8em;
+  }
+}
+
+</style>
+<title>Media Features</title>
+</head>
+<body>
+
+    <HelloWorld>h1</HelloWorld>
+
+</body>
+</html>

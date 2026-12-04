@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagens flexiveis</title>
+</head>
+<body>
+<h1>Imagem flexível</h1>
+<p><strong>Tente produzir uma imagem que se adapta com o tamanho da tela do dispositivo</strong></p>
+<picture>
+<source media="(max-width: 700px)" srcset="linkp.webp" type="image/webp">
+<source media="(max-width: 1000px)" srcset="imagens/linkm.webp" type="image/webp">
+<img src="imagens/linkg.webp" alt="link grande">
+</picture>
+<h1>Reproduzindo audios</h1>
+<p><strong>Aqui vamos reproduzir uma música em mp3</strong></p>
+<audio src="audios/a-bird-s-last-look.mp3" controls autoplay></audio>
+<hr>
+<p><strong>Uma outra forma caso o navegador seja mais limitado e menos compatível</strong></p>
+<audio controls autoplay loop>
+<source src="audios/a-bird-s-last-look.mp3" type="audio/mpeg">
+<source src="audios/a-bird-s-last-look.ogg" type="audio/ogg">
+<source src="audios/a-bird-s-last-look.wav" type="audio/wav">
+<p>Desculpe, o seu navegador não suportou o audio :/</p>
+</audio>
+</body>
+</html>

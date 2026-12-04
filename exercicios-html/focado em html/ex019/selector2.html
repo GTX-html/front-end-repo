@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo classes</title>
+<style>
+div:not(img) {
+height: 200px;
+width: 200px;
+background-color: lightgray;
+text-align: center;
+border: 2px solid black;
+border-radius: 10px;
+}
+div:active {
+background-color: lightskyblue;
+}
+img {
+width: 120px;
+height: auto;
+position: relative;
+right: 10px;
+top: 0px;
+left: 0px;
+}
+</style>
+</head>
+<body>
+<div>
+<p>01</p>
+<img src="linkb.webp" alt="link1">
+</div>
+<br>
+<div>
+<p>02</p>
+<img src="linkm.webp" alt="link2">
+</div>
+<br>
+<div>
+<p>03</p>
+<img src="linkp.webp" alt="link3">
+</div>
+</body>
+</html>

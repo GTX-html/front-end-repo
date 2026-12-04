@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+    <title></title>
+</head>
+<body>
+<h1></h1>
+<section>
+<div>
+<span>Início:</span><input id="inicio" type="number">
+</div>
+<div>
+<span>Fim:</span><input id="fim" type="number">
+</div>
+<div>
+<span>Intervalo:</span><input id="intervalo" type="number">
+</div>
+<div>
+<input type="button" onclick="clicar()" value="criar o passo">
+</div>
+<div id="caixa"></div>
+
+</section>
+<footer style="color: white; font-weight: bold;"><em>©GTX</em></footer>
+<script>
+function clicar() {
+  const ini = document.getElementById('inicio')
+let ini1 = ini.valueAsNumber
+  const fim = document.getElementById('fim')
+let fim1 = fim.valueAsNumber
+  const passo = document.getElementById('intervalo')
+let passo1 = passo.valueAsNumber
+  const box = document.getElementById('caixa')
+//início do código
+box.innerHTML = ""
+if (ini.value.trim() == 0 || fim.value.trim() == 0 || passo.value.trim() == 0) {
+  alert('Preencha absolutamente todos os campos corretamente')
+} else if (ini1 > fim1) {
+  box.innerHTML += '<p>🚩Início</p>'
+  for (let ini1 = ini.valueAsNumber; ini1 >= fim1; ini1 -= passo1) {
+    box.innerHTML += `<span>👉${ini1}</span>`
+}
+    box.innerHTML += '<p>🏁Fim</p>'
+} else {
+  box.innerHTML += '<p>🚩Início</p>'
+for (ini1 = ini.valueAsNumber; ini1 <= fim1; ini1 += passo1) {
+  box.innerHTML += `<span>👉${ini1}</span>`
+}
+  box.innerHTML += '<p>🏁Fim</p>'
+}
+}
+</script>
+</body>
+</html>

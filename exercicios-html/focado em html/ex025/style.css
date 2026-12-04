@@ -1,0 +1,80 @@
+
+
+@font-face {
+  font-family: "Didot";
+  src: url('linotype-didot-roman.ttf') format(truetype);
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url('Montserrat-VariableFont_wght.ttf') format(truetype);
+}
+* {
+  margin: 0px;
+  margin: 0px;
+}
+body {
+  background: #2f3f77;
+  margin: 0px;
+  padding: 0px;
+}
+header {
+  height: 80px;
+  background: #1c1c7c;
+  text-align: center;
+  line-height: 80px;
+  margin-bottom: 15px;
+  color: lightblue;
+  font-family: Didot;
+  font-size: 0.9em;
+  box-shadow: 3px 3px 10px 2px #00000056;
+}
+form {
+  width: 88%;
+  margin: auto;
+  padding: 17px;
+  border-radius: 20px;
+}
+form p {
+  margin: 8px;
+}
+fieldset {
+
+  background: lightblue;
+  border: 2px solid black;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+  font-size: 18px;
+}
+fieldset select, fieldset input {
+  height: 30px;
+  width: 90%;
+  border: 1.8px solid black;
+  border-radius: 5px;
+}
+label {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 16px;
+}
+div {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+div > input {
+  height: 40px;
+  width: 150px;
+  border-radius: 5px;
+  border: 1.8px solid black;
+  font-size: 16px;
+  font-weight: 425;
+}
+textarea {
+  background: url('https://raw.githubusercontent.com/GTX-html/Images-repository/refs/heads/main/nekochaostp.gif') no-repeat center center;
+  background-size: 100% 100%;
+  display: block;
+  margin: auto;
+  border: 1.2px solid dimgray;
+  border-radius: 10px;
+}
