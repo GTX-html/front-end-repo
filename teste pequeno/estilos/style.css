@@ -22,6 +22,7 @@ body,html {
   width: 100vw;
   background-color: #100c10;
   overflow-x: clip;
+  text-wrap: pretty;
 }
 header#head {
   height: 100px;
@@ -80,7 +81,7 @@ main > article > section > p {
   padding: 5px;
 }
 img {
-  width: 100%;
+  width: 90%;
   max-width: 400px;
   display: block;
   margin: 20px auto;
