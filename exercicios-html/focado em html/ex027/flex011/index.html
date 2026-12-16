@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style type="text/css" media="all">
+  #container {
+    width: 368px;
+    height: 350px;
+    background-color: lightsalmon;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: flex-start;
+}
+  .itens {
+    height: 20px;
+    background-color: lightgreen;
+    border: 1px solid purple;
+    margin: 1px;
+    order: 0;
+    flex-basis: 20px;
+    text-align: center;
+    flex-shrink: 1;
+    flex-grow: 1;
+}
+  #item1 {
+  flex: 1 0 80px;
+}
+  #item2 {
+  flex: 3 1 120px;
+}
+  #item3 {
+  flex: 1 1.2 100px;
+}
+
+  #largura {
+  width: 200px;
+  display: block;
+  margin: 20px auto;
+}
+  #saida {
+  text-align: center;
+}
+  </style>
+  <title>Seu titulo aqui!</title>
+</head>
+<body>
+  <div id="container">
+    <div class="itens" id="item1">A</div> 
+    <div class="itens" id="item2">B</div> 
+    <div class="itens" id="item3">C</div> 
+  </div>
+<input type="range" id="largura" value="368" min="100" max="368" step="1" oninput="container.style.width = this.value + 'px'"/>
+<output id="saida">Largura aqui</output>
+<script type="text/javascript" charset="utf-8">
+
+
+</script> 
+</body>
+</html>
