@@ -13,7 +13,7 @@ function fecharMenu() {
   menu.style.width = '0vw'
   lista.style.display = 'none'
 }
-/* Condição que me possibilitou fazer um efeito complicado */
+/* noCondição que me possibilitou fazer um efeito complicado */
   if (menu.style.display = 'block') {
     fundo.onclick = 'fecharMenu()'
   }
