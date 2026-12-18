@@ -7,7 +7,6 @@ function abrirMenu() {
   menu.style.display = 'block'
   lista.style.display = 'block'
   lista.style.opacity = '1'
-  
 }
 function fecharMenu() {
   menu.style.width = '0vw'
