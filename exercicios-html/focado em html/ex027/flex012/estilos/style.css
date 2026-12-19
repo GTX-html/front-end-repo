@@ -106,7 +106,7 @@ main > section > figure {
   text-align: center;
 }
 main > section > figure > img {
-  width: 100%;
+  width: 105%;
   max-width: 500px;
   border: 20px solid white;
   border-image-source: url('../imagens/borda.png');
