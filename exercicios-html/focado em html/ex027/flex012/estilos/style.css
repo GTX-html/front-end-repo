@@ -59,6 +59,18 @@ menu {
   overflow: hidden;
   white-space: nowrap;
 }
+div#menu  {
+  display: flex;
+  justify-content: space-around;
+  height: 60px;
+  background-color: purple;
+}
+div#menu > h2#menu_title {
+  font-family: roboto;
+  font-size: 32px;
+  align-self: center;
+  color: white;
+}
 div#content {
   display: block;
   opacity: 1;
@@ -74,9 +86,10 @@ menu > #content > ul > li {
 }
 menu > #content > span {
   font-size: 36px;
-  color: black;
+  color: #efefef;
   padding: 10px 5px;
   margin-top: 10px;
+  align-self: center;
 }
 
 main {
@@ -86,6 +99,28 @@ main {
 }
 main > section {
   padding: 20px;
+}
+main > section > figure {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+main > section > figure > img {
+  width: 100%;
+  max-width: 500px;
+  border: 20px solid white;
+  border-image-source: url('../imagens/borda.png');
+  border-image-slice: 100;
+  border-image-repeat: repeat;
+}
+main > section > figure > figcaption {
+  color: #ffa400;
+  padding-bottom: 20px;
+  font-style: italic;
+}
+main > section > figure > figcaption > strong#em
+ {
+  color: #ffa400;
 }
 main > section > h2 {
   font-family: "Old Standard TT";
