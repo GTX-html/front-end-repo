@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paleta Studio — Conversor HEX, HSL e HSV</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1 class="title">Paleta Studio</h1>
+        <p class="subtitle">Conversor em tempo real entre HEX, HSL e HSV com geração automática de paletas de 4 cores.</p>
+      </div>
+      <div class="header-swatch" id="headerSwatch" aria-label="Cor principal selecionada">
+        <input type="color" id="nativePicker" value="#3B82F6" aria-label="Selecionar cor visualmente" />
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Conversor em tempo real -->
+      <section class="panel converter-panel" aria-labelledby="converter-heading">
+        <div class="panel-head">
+          <h2 id="converter-heading">Conversor de Cor</h2>
+          <span class="badge-live">Tempo real</span>
+        </div>
+
+        <div class="converter-grid">
+          <!-- Preview principal -->
+          <div class="main-preview-wrap">
+            <div class="main-preview" id="mainPreview">
+              <span class="main-preview-label" id="mainPreviewLabel">#3B82F6</span>
+            </div>
+            <p class="hint">Clique na cor acima para abrir o seletor visual ou edite qualquer campo ao lado.</p>
+          </div>
+
+          <!-- Inputs -->
+          <div class="inputs-stack">
+            <!-- HEX -->
+            <fieldset class="format-group">
+              <legend>HEX</legend>
+              <div class="hex-input-wrap" id="hexWrap">
+                <span class="hex-prefix" aria-hidden="true">#</span>
+                <input
+                  type="text"
+                  id="hexInput"
+                  class="mono-input hex-input"
+                  value="3B82F6"
+                  maxlength="7"
+                  spellcheck="false"
+                  autocomplete="off"
+                  inputmode="text"
+                  aria-label="Código hexadecimal sem cerquilha"
+                  placeholder="3B82F6"
+                />
+                <button type="button" class="inline-copy" data-copy-target="hex" title="Copiar HEX" aria-label="Copiar código HEX">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                </button>
+              </div>
+            </fieldset>
+
+            <!-- HSL -->
+            <fieldset class="format-group">
+              <legend>
+                HSL
+                <button type="button" class="legend-copy" data-copy-target="hsl" title="Copiar HSL" aria-label="Copiar código HSL">Copiar</button>
+              </legend>
+              <div class="triple-inputs">
+                <label class="channel-field">
+                  <span class="channel-label">H <small>0–360°</small></span>
+                  <div class="channel-box">
+                    <input type="number" id="hslH" class="mono-input" min="0" max="360" step="any" aria-label="HSL Matiz (H)" />
+                    <span class="unit">°</span>
+                  </div>
+                </label>
+                <label class="channel-field">
+                  <span class="channel-label">S <small>0–100%</small></span>
+                  <div class="channel-box">
+                    <input type="number" id="hslS" class="mono-input" min="0" max="100" step="any" aria-label="HSL Saturação (S)" />
+                    <span class="unit">%</span>
+                  </div>
+                </label>
+                <label class="channel-field">
+                  <span class="channel-label">L <small>0–100%</small></span>
+                  <div class="channel-box">
+                    <input type="number" id="hslL" class="mono-input" min="0" max="100" step="any" aria-label="HSL Luminosidade (L)" />
+                    <span class="unit">%</span>
+                  </div>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- HSV -->
+            <fieldset class="format-group">
+              <legend>
+                HSV
+                <button type="button" class="legend-copy" data-copy-target="hsv" title="Copiar HSV" aria-label="Copiar código HSV">Copiar</button>
+              </legend>
+              <div class="triple-inputs">
+                <label class="channel-field">
+                  <span class="channel-label">H <small>0–360°</small></span>
+                  <div class="channel-box">
+                    <input type="number" id="hsvH" class="mono-input" min="0" max="360" step="any" aria-label="HSV Matiz (H)" />
+                    <span class="unit">°</span>
+                  </div>
+                </label>
+                <label class="channel-field">
+                  <span class="channel-label">S <small>0–100%</small></span>
+                  <div class="channel-box">
+                    <input type="number" id="hsvS" class="mono-input" min="0" max="100" step="any" aria-label="HSV Saturação (S)" />
+                    <span class="unit">%</span>
+                  </div>
+                </label>
+                <label class="channel-field">
+                  <span class="channel-label">V <small>0–100%</small></span>
+                  <div class="channel-box">
+                    <input type="number" id="hsvV" class="mono-input" min="0" max="100" step="any" aria-label="HSV Valor (V)" />
+                    <span class="unit">%</span>
+                  </div>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+      </section>
+
+      <!-- Paleta HSV -->
+      <section class="panel palette-section" aria-labelledby="hsv-palette-heading">
+        <div class="panel-head">
+          <div>
+            <h2 id="hsv-palette-heading">Paleta HSV</h2>
+            <p class="section-desc">Calculada a partir do código HSV da cor principal usando proporção áurea e ângulo dourado (137,5°).</p>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="hsvCards"></div>
+
+        <div class="preview-block">
+          <div class="preview-head">
+            <h3>Teste da Paleta HSV</h3>
+            <div class="legend-pills">
+              <span><i class="dot" data-dot="hsv-0"></i> Cor 1</span>
+              <span><i class="dot" data-dot="hsv-1"></i> Cor 2</span>
+              <span><i class="dot" data-dot="hsv-2"></i> Cor 3</span>
+              <span><i class="dot" data-dot="hsv-3"></i> Cor 4</span>
+            </div>
+          </div>
+
+          <div class="palette-test hsv-test" id="hsvTest">
+            <div class="test-bar" id="hsvTestBar">
+              <div class="test-brand">
+                <span class="test-logo" id="hsvTestLogo"></span>
+                <strong>Estúdio Visual</strong>
+              </div>
+              <span class="test-pill" id="hsvTestPill">Nova paleta</span>
+            </div>
+
+            <div class="test-body">
+              <div class="test-card" id="hsvTestCard">
+                <span class="test-eyebrow" id="hsvTestEyebrow">Composição em harmonia</span>
+                <h4 id="hsvTestHeading">Cor principal em destaque sobre contraste suave</h4>
+                <p id="hsvTestText">Esta prévia aplica as 4 cores geradas no modo HSV para você avaliar contraste, equilíbrio e hierarquia visual instantaneamente.</p>
+                <div class="test-actions">
+                  <span class="test-btn-primary" id="hsvTestBtnPrimary">Ação principal</span>
+                  <span class="test-btn-secondary" id="hsvTestBtnSecondary">Secundário</span>
+                </div>
+              </div>
+
+              <div class="test-side" id="hsvTestSide">
+                <div class="test-swatch-strip">
+                  <span id="hsvStrip0">Cor 1</span>
+                  <span id="hsvStrip1">Cor 2</span>
+                  <span id="hsvStrip2">Cor 3</span>
+                  <span id="hsvStrip3">Cor 4</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Paleta HSL -->
+      <section class="panel palette-section" aria-labelledby="hsl-palette-heading">
+        <div class="panel-head">
+          <div>
+            <h2 id="hsl-palette-heading">Paleta HSL</h2>
+            <p class="section-desc">Calculada a partir do código HSL da cor principal — ideal para interfaces escuras com acento e contraste calibrado.</p>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="hslCards"></div>
+
+        <div class="preview-block">
+          <div class="preview-head">
+            <h3>Teste da Paleta HSL</h3>
+            <div class="legend-pills">
+              <span><i class="dot" data-dot="hsl-0"></i> Cor n1</span>
+              <span><i class="dot" data-dot="hsl-1"></i> Cor n2</span>
+              <span><i class="dot" data-dot="hsl-2"></i> Cor n3</span>
+              <span><i class="dot" data-dot="hsl-3"></i> Cor n4</span>
+            </div>
+          </div>
+
+          <div class="palette-test hsl-test" id="hslTest">
+            <div class="test-bar" id="hslTestBar">
+              <div class="test-brand">
+                <span class="test-logo" id="hslTestLogo"></span>
+                <strong id="hslTestBrandText">Painel App</strong>
+              </div>
+              <span class="test-pill" id="hslTestPill">Ativo</span>
+            </div>
+
+            <div class="test-body">
+              <div class="test-card" id="hslTestCard">
+                <span class="test-eyebrow" id="hslTestEyebrow">Visão geral do projeto</span>
+                <h4 id="hslTestHeading">Interface escura com fundo, superfície e texto derivados da mesma cor</h4>
+                <p id="hslTestText">Fundo na Cor n2, superfície na Cor n3, tipografia na Cor n4 e elementos interativos na Cor n1.</p>
+                <div class="test-actions">
+                  <span class="test-btn-primary" id="hslTestBtnPrimary">Começar agora</span>
+                  <span class="test-btn-secondary" id="hslTestBtnSecondary">Ver detalhes</span>
+                </div>
+              </div>
+
+              <div class="test-metrics">
+                <div class="metric-box" id="hslMetric1">
+                  <span class="metric-label">Contraste</span>
+                  <strong class="metric-value" id="hslContrastRatio">—</strong>
+                </div>
+                <div class="metric-box" id="hslMetric2">
+                  <span class="metric-label">Acento</span>
+                  <strong class="metric-value" id="hslAccentHex">—</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copiado!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

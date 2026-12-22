@@ -1,0 +1,21 @@
+Crie um site conversor de HEX, HSL e HSV onde só precisa de um valor para definir o valor do resto. Esse site também pode criar uma paleta de 4 cores utilizando o valor HSV. Aqui estão as funcionalidades do site: 
+
+-A parte da conversão que citei anteriormente.
+-O site deve ter uma parte quer pegue o código HSV da cor e faça uma paleta de 4 cores com o seguinte procedimento em cada cor:
+  •Cor 1: Cor principal na qual foi posta no formulário
+  •Cor 2: H = H da cor principal -137,5°(se o resultado for negativo adicione mais 360°), S = 95%, V = V da cor principal.
+  •Cor 3: H = H da cor principal, S = S da cor principal × 0,618(com arredondamento), V = 81%
+  •Cor 4: H = H da cor principal, S = S da cor principal, V = V da cor principal × 0,382(com arredondamento).
+
+-E também uma outra parte de paleta de 4 cores que envolve o código HSL agora:
+
+  •Cor n1: cor principal posta
+  •Cor n2: H = H = H da cor principal, S = S da cor principal × 0,15(com arredondamento), L = 9%
+  •Cor n3: H = H da cor principal, S = S da cor n2 × 1,618(com arredondamento), L = L  da cor n2 × 1,618(com arredondamento).
+  •Cor n4: H = H da cor principal, S = S da cor principal × 0,382(com arredondamento), L = 90%.
+
+-As 4 cores precisam aparecer em 4 cards com o código HEX, HSL e HSV delas. Tendo a possibilidade de copiar uma ou outra.
+-As mudanças devem ocorrer em tempo real, sem botões ou algo.
+-Os inputs do HSL e HSV precisam especificar o valor do H, do S e do V/L.
+-O input do HEX tem que estar com o # já posto sem precisar digitar.
+-Tem que ter uma div de teste de paleta para já ver como fica cada paleta.
