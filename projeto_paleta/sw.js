@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ultra-palette-v1';
+const CACHE_NAME = 'ultra-palette-v2';
 
 const ASSETS = [
   './',
