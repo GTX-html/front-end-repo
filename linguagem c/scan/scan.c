@@ -6,7 +6,7 @@ int main() {
   int idade = 0;
 
   printf("Informe seu nome e idade: \n");
-  scanf("%9s %d", &nome, &idade);
+  scanf("%9s + %d", &nome, &idade);
 
   printf("Seu nome é %s e você tem %d anos de idade\n", nome, idade);
 }

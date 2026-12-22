@@ -1,0 +1,18 @@
+@charset "UTF-8";
+
+:root {
+  
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, Sans-Serif, Times, serif;
+}
+body, html {
+  height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+}
+header {
+  height: 80px;
+}
