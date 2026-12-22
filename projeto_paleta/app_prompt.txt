@@ -1,0 +1,36 @@
+Atue como um desenvolvedor front-end e transforme este site estático em um PWA (Progressive Web App) instalável para publicação no GitHub Pages.
+
+Contexto do projeto:
+- O site já possui seus arquivos normais (HTML, CSS, JS).
+- Os arquivos de ícone já estão no repositório (verifique os caminhos e nomes exatos existentes antes de configurar).
+- O repositório se chama `front-end-repo`, então o site publicado ficará no subcaminho `/front-end-repo/` (GitHub Pages).
+- Nome do app (`name`): `Ultra Palette`
+- Nome curto (`short_name`): `UPal`
+
+O que você precisa fazer:
+1. Analise a estrutura atual de arquivos do projeto e localize onde estão os ícones e o arquivo HTML principal.
+2. Crie o arquivo `manifest.json` na raiz do projeto com:
+   - `name`: `"Ultra Palette"`
+   - `short_name`: `"UPal"`
+   - `start_url`: `"/front-end-repo/"`
+   - `scope`: `"/front-end-repo/"`
+   - `display`: `"standalone"`
+   - `background_color` e `theme_color` coerentes com o visual atual do CSS do site
+   - `icons` apontando exatamente para os caminhos e tamanhos reais dos ícones já existentes no repositório (respeitando maiúsculas/minúsculas).
+3. Crie o arquivo `sw.js` na raiz do projeto com:
+   - Cache dos arquivos estáticos essenciais (HTML principal, CSS, JS, `manifest.json` e ícones) usando caminhos corretos para o subcaminho `/front-end-repo/` (ou caminhos relativos `./`).
+   - Evento `install` para abrir e popular o cache.
+   - Evento `activate` para limpar caches antigos quando a versão do cache mudar (`CACHE_NAME`).
+   - Evento `fetch` interceptando requisições `GET` (priorizando cache com fallback para rede, ou rede com fallback para cache para o HTML).
+4. Atualize o `index.html`:
+   - Adicione `<link rel="manifest" href="./manifest.json">` no `<head>`.
+   - Adicione `<meta name="theme-color" content="...">` combinando com o manifesto.
+   - Registre o Service Worker via JavaScript usando `navigator.serviceWorker.register("./sw.js", { scope: "./" })` dentro do evento `load`.
+   - Se fizer sentido para o site, adicione também `<link rel="apple-touch-icon">` apontando para o ícone principal.
+5. Ao final, mostre:
+   - O resumo dos arquivos criados e alterados.
+   - Um checklist rápido para eu validar no DevTools (aba Application > Manifest e Service Workers) depois do deploy no GitHub Pages.
+
+Restrições:
+- Não altere o layout ou a lógica principal existente do site além do necessário para o PWA.
+- Não crie ícones fictícios se os arquivos reais já existirem; use os caminhos encontrados no repositório.
