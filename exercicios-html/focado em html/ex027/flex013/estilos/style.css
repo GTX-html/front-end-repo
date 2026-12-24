@@ -1,18 +1,135 @@
 @charset "UTF-8";
+@font-face {
+  font-family: 'Invincible';
+  src: url('../Invincible.ttf');
+}
 
 :root {
-  
+  /* 
+  #662555
+  #191518
+  #2A2228
+  #EAE1E8
+*/
+  --main: #CF7Cbf;
+  --bg: #191518;
+  --surface: #2a2228;
+  --text: #eae1e8;
 }
 * {
   margin: 0;
   padding: 0;
   font-family: Arial, Helvetica, Sans-Serif, Times, serif;
+    box-sizing: border-box;
 }
 body, html {
-  height: 100vh;
-  width: 100vw;
-  box-sizing: border-box;
+  background-color: var(--bg);
 }
 header {
-  height: 80px;
+  height: 100px;
+  background-color: var(--surface);
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 30px;
+}
+header > h1 {
+  font-family: Invincible;
+  font-size: 4em;
+  letter-spacing: 8px;
+  align-self: center;
+  color: var(--main);
+  margin-top: -20px;
+}
+header > nav {
+  min-width: 220px;
+  display: flex;
+  justify-content: space-around;
+  align-self: flex-start;
+  position: absolute;
+  bottom: 2%;
+}
+header > nav > a {
+  font-size: 1em;
+  font-weight: normal;
+  color: var(--text);
+  text-decoration: none;
+}
+main {
+  width: 90%;
+  max-width: 800px;
+  margin: 15px auto;
+  margin-bottom: 20px;
+  background-color: var(--surface);
+  padding-top: 5px;
+  padding-block: 10px;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px 0.5px #eae1e855;
+}
+section.moon {
+  width: 95%;
+  margin: 15px auto;
+  margin-bottom: 20px;
+}
+section.sec {
+  width: 95%;
+  max-width: 700px;
+  display: flex;
+  flex-flow: column nowrap;
+  margin: auto;
+}
+.artigo1, .artigo2 {
+  width: 100%;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+div#moonwalk {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+} 
+div#moonwalk > video {
+  height: auto;
+  width: 90%;
+  border-radius: 20px;
+}
+div#video {
+  height: auto;
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+}
+iframe {
+  width: 100%;
+  border-radius: 20px;
+}
+p, h2 {
+  color: var(--text);
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+h2 {
+  font-family: Georgia;
+  color: var(--main);
+  text-align: center;
+}
+p {
+  font-size: 1.05em;
+  line-height: 1.4;
+}
+
+footer {
+  text-align: center;
+  margin: 20px auto;
+}
+footer > p {
+  font-family: Georgia;
+  color: var(--main);
 }

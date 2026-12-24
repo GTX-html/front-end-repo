@@ -1,0 +1,38 @@
+@media (min-width: 680px) {
+  
+div#moonwalk {
+  height: auto;
+  width: 80%;  
+  margin: auto;
+}
+div#video {
+  height: auto;
+  width: 80%;
+  margin: auto;
+ }
+}
+
+@media (min-width: 1023px) {
+
+div.text {
+  flex: 1 1 300px;
+}
+div#moonwalk {
+  width: 400px;
+}
+video {
+  height: auto;
+  width: 400px;
+  align-self: center;
+}
+div#video {
+  height: auto;
+  width: 400px;
+  justify-content: flex-end;
+}
+div#video > iframe {
+  height: 226px;
+  width: 400px;
+  align-self: center;
+}
+}
