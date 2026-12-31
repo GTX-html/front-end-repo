@@ -14,7 +14,7 @@ body, html {
   background-image: url("amazonia.jpg");
   background-repeat: no-repeat;
   background-position: bottom center;
-  background-size: cover;
+  background-size: 100% 100%;
   font-family: Arial;
   display: flex;
   justify-content: center;
@@ -23,6 +23,8 @@ body, html {
 }
 
 main {
+  position: absolute;
+  top: 10%;
   background-color: #000000af;
   height: 450px;
   width: 70%;
@@ -75,23 +77,23 @@ span#aviso {
 p {
   margin: 10px;
   font-family: Montserrat;
-  font-size: 1.1em;
+  font-size: 1.05em;
   color: #efefef;
 }
 strong {
   font-family: Arial;
-  font-size: 1.15em;
+  font-size: 1.1em;
   color: white;
 }
 footer {
   background-color: #000000af;
   height: 80px;
   width: 100%;
-  position: absolute;
-  bottom: 0;
   display: flex;
   justify-content: center;
   align-items: center;
+  position: absolute;
+  bottom: 0px;
 }
 footer > #foot {
   font-size: 1.1em;
@@ -99,4 +101,12 @@ footer > #foot {
 }
 footer a {
   color: #00bcbc;
+}
+@media (min-width: 768px) {
+  p {
+    font-size: 1.1em;
+  }
+  strong {
+    font-size: 1.15em;
+}
 }
