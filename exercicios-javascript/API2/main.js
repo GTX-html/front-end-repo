@@ -7,13 +7,13 @@ function porDados(dados) {
   document.querySelector(".cep").innerHTML = `<strong>CEP: </strong>${dados.cep.replace(/^(\d{5})(\d{3})$/, "$1-$2")}`
   document.querySelector(".cidade").innerHTML = `<strong>Cidade: </strong>${dados.city}`
   document.querySelector(".estado").innerHTML = `<strong>Estado: </strong>${dados.state}`
-  if (dados.neghboorhood = 'null') {
+  if (dados.neighborhood === null) {
     document.querySelector(".bairro").innerHTML = `<strong>Bairro: </strong><em>Este CEP não especifica bairro</em>`
   } else {
-    document.querySelector(".bairro").innerHTML = `<strong>Bairro: </strong>${dados.neghboorhood}`
+    document.querySelector(".bairro").innerHTML = `<strong>Bairro: </strong>${dados.neighborhood}`
       
   }
-  if (dados.street = 'null') {
+  if (dados.street === null) {
     document.querySelector(".rua").innerHTML = `<strong>Rua: </strong><em>Este CEP não especifica uma rua</em>`
   } else {
     document.querySelector(".rua").innerHTML = `<strong>Rua: </strong>${dados.street}`
