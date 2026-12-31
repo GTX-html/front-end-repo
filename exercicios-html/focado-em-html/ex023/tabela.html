@@ -8,7 +8,7 @@
   font-family: Arial;
 }
 table {
-  width: 90%;
+  width: 345.60px;
   height: 430px;
   border: 3.5px solid black;
   margin: auto;
@@ -29,10 +29,12 @@ td#especial {
   display: flex;
   border: none;
   width: 90%;
-  font-size: 1.5em;
+  font-size: 1.4em;
   font-weight: bold;
   align-items: center;
   margin-top: 10px;
+  border: 2px solid black;
+  padding: 5px;
 }
 p {
   vertical-align: middle;
@@ -49,8 +51,15 @@ td {
   margin: 0px 10px;
 }
 img {
+  display: none;
   width: 100%;
   height: 100%;
+}
+
+@media print {
+  table {
+  width: 345.60px;
+}
 }
 </style>
   <title>Seu titulo aqui!</title>
@@ -75,7 +84,7 @@ img {
     </tr>
     <tr>
     <td id="especial">
-    <p id="texto">Fale 9 personagens que você gosta e deixem os outros te julgarem</p>
+    <p id="texto">Fale 9 personagens que você gosta e deixe os outros assumirem algo</p>
     </tr>
   </table>
 </div>

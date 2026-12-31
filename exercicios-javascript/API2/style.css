@@ -1,0 +1,102 @@
+@font-face {
+  font-family: montserrat;
+  src: url("Montserrat-VariableFont_wght.ttf");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body, html {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("amazonia.jpg");
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: cover;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+main {
+  background-color: #000000af;
+  height: 450px;
+  width: 70%;
+  border: 1px solid;  
+  border-radius: 20px;
+  padding: 10px;
+  display: flex;
+  flex-flow: column;
+}
+h1 {
+  font-family: Montserrat;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+form {
+  display: flex;
+  flex-flow: column;
+  padding: 10px;
+}
+label {
+  font-family: Montserrat;
+  font-size: 1.1em;
+  color: white;
+  margin-left: 5px;
+}
+input#codigo-postal {
+  transition: 0.3s;
+  padding: 10px;
+  margin: 5px;
+  font-size: 0.9em;
+}
+input#codigo-postal:focus {
+  outline: transparent;
+}
+input[type="submit"] {
+  background-color: green;
+  font-size: 1.1em;
+  padding: 10px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin: 5px;
+}
+span#aviso {
+  font-size: 0.8em;
+  margin-left: 5px;
+}
+p {
+  margin: 10px;
+  font-family: Montserrat;
+  font-size: 1.1em;
+  color: #efefef;
+}
+strong {
+  font-family: Arial;
+  font-size: 1.15em;
+  color: white;
+}
+footer {
+  background-color: #000000af;
+  height: 80px;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+footer > #foot {
+  font-size: 1.1em;
+  font-family: Montserrat;
+}
+footer a {
+  color: #00bcbc;
+}

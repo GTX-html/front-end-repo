@@ -1,13 +1,13 @@
 {
   "version": 2,
   "metadata": {
-    "createdAt": "2026-09-27T23:55:09.476Z",
-    "appVersion": "1.12.6-nightly.c2c308a",
-    "pluginCount": 20,
+    "createdAt": "2026-12-29T13:42:19.480Z",
+    "appVersion": "1.11.7-nightly.3b81aec",
+    "pluginCount": 14,
     "hasSettings": true,
     "hasKeyBindings": true
   },
-  "checksum": "5af905e2",
+  "checksum": "507673e4",
   "settings": {
     "animation": "yes",
     "appTheme": "acode purple",
@@ -17,7 +17,9 @@
       "sortByName": true
     },
     "formatter": {
-      "c": "lsp"
+      "c": "lsp",
+      "javascript": "default",
+      "lua": "Acode Language Client"
     },
     "maxFileSize": 12,
     "serverPort": 8158,
@@ -26,7 +28,7 @@
     "previewMode": "inapp",
     "disableCache": true,
     "useCurrentFileForPreview": true,
-    "host": "localhost",
+    "host": "gtx-local",
     "search": {
       "caseSensitive": false,
       "regExp": false,
@@ -34,13 +36,13 @@
     },
     "lang": "pt-BR",
     "fontSize": "15px",
-    "editorTheme": "vs_theme",
+    "editorTheme": "vscode-dark",
     "textWrap": true,
     "softTab": true,
     "tabSize": 2,
     "retryRemoteFsAfterFail": true,
     "linenumbers": true,
-    "formatOnSave": true,
+    "formatOnSave": false,
     "fadeFoldWidgets": false,
     "autoCorrect": true,
     "openFileListPos": "header",
@@ -61,14 +63,14 @@
     "checkFiles": true,
     "checkForAppUpdates": false,
     "desktopMode": false,
-    "console": "legacy",
+    "console": "eruda",
     "keyboardMode": "NORMAL",
     "rememberFiles": true,
     "rememberFolders": true,
     "diagonalScrolling": false,
     "reverseScrolling": false,
     "teardropTimeout": 3000,
-    "teardropSize": 0,
+    "teardropSize": 20,
     "scrollSpeed": "NORMAL",
     "customTheme": {
       "name": "Custom",
@@ -99,8 +101,8 @@
       "dangerTextColor": "rgb(255, 255, 255)",
       "fileTabWidth": "120px"
     },
-    "relativeLineNumbers": true,
-    "elasticTabstops": false,
+    "relativeLineNumbers": false,
+    "elasticTabstops": true,
     "rtlText": false,
     "hardWrap": false,
     "useTextareaForIME": false,
@@ -187,10 +189,11 @@
     "showSideButtons": true,
     "showAnnotations": false,
     "pluginsDisabled": {
+      "sebastianjnuwu.acode.eruda": true,
+      "acode.language.client": true,
       "acode.plugin.pinchtozoom": true,
       "twistedfish.emoji_picker": true,
-      "x.friend": true,
-      "com.kaka.cssvarautocomplete": true
+      "com.alpha10.quickjsrunner": true
     },
     "developerMode": false,
     "terminalSettings": {
@@ -214,50 +217,25 @@
       "touchSelectionHapticFeedback": true,
       "touchSelectionShowContextMenu": true
     },
-    "acode.plugin.github": {
-      "askCommitMessage": true
+    "bajrangcoder.sweet": {
+      "themeIcon": true,
+      "fileTabAnimation": true,
+      "floatingBtnAnimation": true,
+      "imageUrl": "https://localhost/__cdvfile_files-external__/sweetplasma_bg_img.png",
+      "blurValue": "4px",
+      "transparency": "0.4",
+      "fancyAcode": true,
+      "fancyUniversalBlurValue": "0px",
+      "promptBlurValue": "",
+      "contextMenuBlurValue": "",
+      "paletteBlurValue": "",
+      "cursorMenuBlurValue": "",
+      "aceCompletionBlurValue": "",
+      "animatedGradientOverlay": false
     },
-    "acode.plugin.pinchtozoom": {
-      "pluginEnabled": true,
-      "maxHighlightRows": 0,
-      "zoomMode": "savePerFile",
-      "customDefaultZoom": 12,
-      "minZoom": 8,
-      "maxZoom": 50
+    "acode.plugin.snippets": {
+      "snippetLocation": ""
     },
-    "prettier": {},
-    "uiZoom": 100,
-    "cursorWidth": 2,
-    "appFont": "",
-    "localWordCompletion": true,
-    "languageCompletion": true,
-    "recommendExtensions": true,
-    "useEmmet": true,
-    "autoIndent": true,
-    "codeFolding": true,
-    "autoCloseBrackets": true,
-    "bracketMatching": true,
-    "highlightActiveLine": true,
-    "highlightSelectionMatches": false,
-    "autoCloseTags": true,
-    "autoRenameTags": true,
-    "scrollbarHeight": 50,
-    "scrollPastEnd": "medium",
-    "showSponsorSidebarApp": true,
-    "lintGutter": false,
-    "indentGuides": false,
-    "rainbowBrackets": false,
-    "lsp": {
-      "servers": {},
-      "allowNonTerminalWorkspace": false,
-      "runtime": {
-        "default": "auto",
-        "servers": {},
-        "workspaces": {}
-      }
-    },
-    "shiftClickSelection": true,
-    "showShareButton": true,
     "com.livehtml.preview": {
       "autoReload": true,
       "reloadDelay": 250,
@@ -265,14 +243,8 @@
       "cssHotReload": true,
       "showConsoleErrors": true,
       "viewport": "responsive",
-      "tabs": [
-        {
-          "id": "content://com.android.externalstorage.documents/tree/0482-1BF4%3ADocuments%2Facode::0482-1BF4:Documents/acode/exercicios-javascript/exercicios/aula011/incremento.html",
-          "uri": "content://com.android.externalstorage.documents/tree/0482-1BF4%3ADocuments%2Facode::0482-1BF4:Documents/acode/exercicios-javascript/exercicios/aula011/incremento.html",
-          "name": "incremento.html"
-        }
-      ],
-      "activeTabId": "content://com.android.externalstorage.documents/tree/0482-1BF4%3ADocuments%2Facode::0482-1BF4:Documents/acode/exercicios-javascript/exercicios/aula011/incremento.html",
+      "tabs": [],
+      "activeTabId": null,
       "settingsVersion": 2
     }
   },
@@ -1880,68 +1852,38 @@
     }
   },
   "installedPlugins": [
-    "twistedfish.emoji_picker",
-    "acode.plugin.pinchtozoom",
-    "acode.plugin.kimbie",
-    "acode.fonticons",
-    "x.friend",
     "sebastianjnuwu.theme.vscode",
-    "sebastianjnuwu.material.icons",
+    "bajrangcoder.sweet",
+    "acode.plugin.snippets",
     "com.kaka.cssvarautocomplete",
     "my.icons",
-    "ajr.minecraft_lang.mode",
-    "acode.plugin.oceanligh",
-    "acode.plugin.github",
+    "kc.aadin.smoothcursor",
     "com.alpha10.quickjsrunner",
     "rsjronilson.css.peek",
     "fast.html",
     "acode.plugin.vscode.dark.editor",
-    "sync",
-    "mayank.plugin.vs_theme",
     "com.livehtml.preview",
-    "pink.boo.theme"
+    "acode.additional.langmodes",
+    "bajrangcoder.path.intellize",
+    "com.ayush.quicksnippet"
   ],
   "pluginDetails": [
     {
-      "id": "twistedfish.emoji_picker",
-      "name": "TwistEdFish Emoji Picker",
-      "version": "1.3.0",
-      "source": null
-    },
-    {
-      "id": "acode.plugin.pinchtozoom",
-      "name": "Pinch 2 Zoom",
-      "version": "2.2.2",
-      "source": null
-    },
-    {
-      "id": "acode.plugin.kimbie",
-      "name": "Kimbie Theme",
-      "version": "1.0.0",
-      "source": null
-    },
-    {
-      "id": "acode.fonticons",
-      "name": "Font icons",
-      "version": "1.0.1",
-      "source": null
-    },
-    {
-      "id": "x.friend",
-      "name": "Friend - BETA",
-      "version": "0.1.0",
-      "source": null
-    },
-    {
       "id": "sebastianjnuwu.theme.vscode",
       "name": "Acode Purple (theme)",
-      "version": "1.1.7",
+      "version": "1.1.9",
       "source": null
     },
     {
-      "id": "sebastianjnuwu.material.icons",
-      "name": "Material Icons",
-      "version": "1.2.4",
+      "id": "bajrangcoder.sweet",
+      "name": "SweetPlasma",
+      "version": "1.1.2",
+      "source": null
+    },
+    {
+      "id": "acode.plugin.snippets",
+      "name": "Snippets",
+      "version": "2.0.0",
       "source": null
     },
     {
@@ -1957,21 +1899,9 @@
       "source": null
     },
     {
-      "id": "ajr.minecraft_lang.mode",
-      "name": "Minecraft Lang Mode",
-      "version": "1.0.1",
-      "source": null
-    },
-    {
-      "id": "acode.plugin.oceanligh",
-      "name": "Ocean Light",
-      "version": "1.0.0",
-      "source": null
-    },
-    {
-      "id": "acode.plugin.github",
-      "name": "Github",
-      "version": "2.0.1",
+      "id": "kc.aadin.smoothcursor",
+      "name": "Smooth Cursor",
+      "version": "2.1.0",
       "source": null
     },
     {
@@ -1982,8 +1912,8 @@
     },
     {
       "id": "rsjronilson.css.peek",
-      "name": "Acode CssPeek",
-      "version": "1.1.0",
+      "name": "Css Peek Acode",
+      "version": "1.1.1",
       "source": null
     },
     {
@@ -1999,27 +1929,27 @@
       "source": null
     },
     {
-      "id": "sync",
-      "name": "AcodeSync - BETA",
-      "version": "1.0.3",
-      "source": null
-    },
-    {
-      "id": "mayank.plugin.vs_theme",
-      "name": "VS Theme",
-      "version": "1.0.0",
-      "source": null
-    },
-    {
       "id": "com.livehtml.preview",
       "name": "Live Html",
       "version": "3.0.3",
       "source": null
     },
     {
-      "id": "pink.boo.theme",
-      "name": "Pink Boo Theme",
-      "version": "1.0.02",
+      "id": "acode.additional.langmodes",
+      "name": "Additional Language Modes",
+      "version": "1.2.2",
+      "source": null
+    },
+    {
+      "id": "bajrangcoder.path.intellize",
+      "name": "PathIntellisense",
+      "version": "1.2.0",
+      "source": null
+    },
+    {
+      "id": "com.ayush.quicksnippet",
+      "name": "Quick Snippet",
+      "version": "5.0.0",
       "source": null
     }
   ]

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Seu titulo aqui!</title>
+</head>
+<body>
+<main>
+<div id="form">
+<h1>Local por CEP</h1>
+  <form method="get" accept-charset="utf-8">
+    <label for="codigo-postal">CEP:</label>
+    <input type="text" inputmode="numeric" id="codigo-postal" minlength="8" maxlength="9" pattern="\d{5}-?\d{3}" required placeholder="Ex.: 00000-000(ou sem hífen)"/>
+    <span id="aviso" style="color: red;"></span>
+  <input id="envio" type="submit" onclick="enviarCep()" value="enviar">
+  </form>
+  <div id="resultado">
+    <p class="cep"><strong>CEP: </strong>Aguardando...</p>
+    <p class="cidade"><strong>Cidade: </strong>Aguardando...</p>
+    <p class="estado"><strong>Estado: </strong>Aguardando...</p>
+    <p class="bairro"><strong>Bairro: </strong>Aguardando...</p>
+    <p class="rua"><strong>Rua: </strong>Aguardando...</p>
+  </div>
+</div>
+</main>
+<footer>
+  <p id="foot">Este site usou o <a href="https://brasilapi.com.br/">BrasilAPI</a></p>
+</footer>
+<script src="main.js">
+</script>
+</body>
+</html>
