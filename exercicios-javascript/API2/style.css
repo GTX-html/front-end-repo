@@ -26,13 +26,11 @@ main {
   position: absolute;
   top: 10%;
   background-color: #000000af;
-  height: 450px;
+  height: 500px;
   width: 70%;
   border: 1px solid;  
   border-radius: 20px;
   padding: 10px;
-  display: flex;
-  flex-flow: column;
 }
 h1 {
   font-family: Montserrat;
@@ -47,6 +45,7 @@ form {
   padding: 10px;
 }
 label {
+  display: block;
   font-family: Montserrat;
   font-size: 1.1em;
   color: white;
@@ -74,6 +73,9 @@ span#aviso {
   font-size: 0.8em;
   margin-left: 5px;
 }
+div#resultado {
+  position: relative;
+}
 p {
   margin: 10px;
   font-family: Montserrat;
@@ -86,14 +88,14 @@ strong {
   color: white;
 }
 footer {
-  background-color: #000000af;
-  height: 80px;
+  background-color: transparent;
+  height: 20px;
   width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  margin: auto;
   position: absolute;
-  bottom: 0px;
+  display: flex;
+  align-self: flex-end;
+  bottom: 35px;
 }
 footer > #foot {
   font-size: 1.1em;
