@@ -14,7 +14,7 @@ body, html {
   background-image: url("amazonia.jpg");
   background-repeat: no-repeat;
   background-position: bottom center;
-  background-size: 100% 100%;
+  background-size: cover;
   font-family: Arial;
   display: flex;
   justify-content: center;
