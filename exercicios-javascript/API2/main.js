@@ -9,12 +9,20 @@ function porDados(dados) {
   document.querySelector(".estado").innerHTML = `<strong>Estado: </strong>${dados.state}`
   if (dados.neighborhood === null) {
     document.querySelector(".bairro").innerHTML = `<strong>Bairro: </strong><em>Este CEP não especifica bairro</em>`
+  } else if (dados.neighborhood !== null) {
+    document.querySelector(".bairro").innerHTML = `<strong>Distrito: </strong>${dados.neighborhood}`
+
   } else {
     document.querySelector(".bairro").innerHTML = `<strong>Bairro: </strong>${dados.neighborhood}`
       
   }
   if (dados.street === null) {
+   if (dados.street === null && dados.neighborhood !== null) {
+    document.querySelector(".rua").innerHTML = `<strong>Rua: </strong><em>Este CEP não especifica uma rua pois é um distrito</em>`
+  } else {
     document.querySelector(".rua").innerHTML = `<strong>Rua: </strong><em>Este CEP não especifica uma rua</em>`
+    
+  }
   } else {
     document.querySelector(".rua").innerHTML = `<strong>Rua: </strong>${dados.street}`
     
